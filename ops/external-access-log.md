@@ -559,3 +559,11 @@ Add a new row (newest first) for each fetch:
 - 2026-11-30 08:59 EST (Dana, WPB weekly update): GET https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-11-nov-pfa/pf-11_23_26_city-commission-agenda.pdf (read-only, HTTP 200, 263140 bytes) — Nov 23 pass/fail PDF, downloaded to tmp/, extracted with pdftotext, PDF not stored in the repo. Nothing written to any city system.
 - 2026-11-30 08:59 EST (Dana, WPB weekly update): GET https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/11-nov-2026-final-cca/11_30_26_special-city-commission-agenda_proposed-charter-amendmends-discussion.pdf (read-only, HTTP 200, 117302 bytes) — Nov 30 special meeting agenda PDF, downloaded to tmp/, extracted with pdftotext, PDF not stored in the repo. Nothing written to any city system.
 - 2026-11-30 08:59 EST (Dana, WPB weekly update): GET https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Proposed-Charter-Amendments-Discussion (read-only, HTTP 200, 108383 bytes) — City event page for the special meeting; its readable text did not give a time or location, so the calendar uses the agenda PDF's 5:00 PM and flags the location as unconfirmed. Nothing written to any city system.
+
+## 2026-11-30 08:59–09:00 EST — Riley: verification of Dana's weekly update `cf5cf49` (read-only)
+- gh api GET repos/awormus/wpb/pages/builds/latest — "building" at 08:58 EST, then "built" at 08:59:03 EST on `cf5cf49`.
+- GET https://awormus.github.io/wpb/commission/2026-11-30/ — HTTP 200, 3464 bytes.
+- GET https://awormus.github.io/wpb/commission/2026-11-23/ — HTTP 200, 9431 bytes.
+- GET https://awormus.github.io/wpb/calendar/ — HTTP 200, 90859 bytes.
+- GET https://awormus.github.io/wpb/calendar.ics — HTTP 200, 147597 bytes, 109 VEVENTs.
+- No city or government system was accessed or written.
