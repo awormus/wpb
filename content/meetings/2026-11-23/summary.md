@@ -6,8 +6,11 @@ time: "17:00"
 location: "Commission Chambers, 401 Clematis Street, West Palm Beach, FL 33401"
 summary_basis: agenda
 agenda_text: ./agenda.md
-notes: "Scheduled items below follow the final agenda (retrieved 2026-11-23). The pass/fail sheet is not posted yet, so no vote outcomes are recorded; do not treat items below as adopted outcomes."
+notes: "Scheduled items below follow the final agenda (retrieved 2026-11-23). Outcomes in the Outcomes section are taken from the official pass/fail sheet (retrieved 2026-11-30)."
 sources:
+  - title: Pass/Fail Agenda — November 23, 2026
+    url: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-11-nov-pfa/pf-11_23_26_city-commission-agenda.pdf
+    retrieved: 2026-11-30
   - title: Final City Commission Agenda — November 23, 2026
     url: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/11-nov-2026-final-cca/11_23_26_final-city-commission-agenda.pdf
     retrieved: 2026-11-23
@@ -23,7 +26,7 @@ sources:
 
 **When:** November 23, 2026, 5:00 PM  
 **Where:** Commission Chambers, 401 Clematis Street  
-**Source:** Official final agenda PDF on wpb.org (linked below). This page summarizes **what is scheduled on the final agenda**, not vote outcomes; the pass/fail sheet is not posted yet.
+**Source:** Official final agenda PDF on wpb.org (linked below). This page summarizes **what was scheduled on the final agenda**; recorded outcomes are in the Outcomes section, from the official pass/fail sheet.
 
 **Final agenda** (retrieved 2026-11-23; it replaces the draft retrieved 2026-11-16). It includes second reading of Ordinance No. 5188-26 (Publix Outside Closing Date; first reading was approved November 9) and second reading of Ordinance No. 5183-26 (CityPlace DRI Small Business Enterprise language; first reading was approved November 9). Resolution No. 217-26, approved November 9, is not on this agenda. Ordinance No. 5190-26 (Breakwater Hospitality Group ground lease), which was on the November 2 draft for the November 9 meeting but not on that meeting’s final agenda or pass/fail sheet, is also not on this agenda.
 
@@ -56,7 +59,18 @@ Call to order, moment of silence, pledge, civility/decorum, and any agenda addit
 
 See [9. Comments From The Public](./agenda.md#item-9) in the full agenda text.
 
+## Outcomes (from the official pass/fail agenda)
+
+The official pass/fail agenda ([pass-fail.md](./pass-fail.md); retrieved 2026-11-30) records the following headings. No item on the sheet is marked failed, continued, or pulled.
+
+- **Consent Calendar ([6](./pass-fail.md#item-6)):** "ALL ITEMS WERE APPROVED."
+- **Public Hearing ([7](./pass-fail.md#item-7)):** "ALL ITEMS WERE APPROVED."
+- **Public Hearing - Quasi-Judicial ([8](./pass-fail.md#item-8)):** "ALL ITEMS WERE APPROVED."
+- **Comments by the Mayor and City Commissioners ([10](./pass-fail.md#item-10)):** "A SPECIAL CITY COMMISSION MEETING WAS SCHEDULED FOR NOVEMBER 30, 2026." (see [Nov 30 special meeting](../2026-11-30/summary.md))
+- **Adjournment ([11](./pass-fail.md#item-11)):** "ADJOURNMENT- 7:00 P.M."
+
 ## Official documents (on wpb.org — not stored here)
 
+- [Pass/fail agenda PDF (November 23, 2026)](https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-11-nov-pfa/pf-11_23_26_city-commission-agenda.pdf)
 - [Final agenda PDF (November 23, 2026)](https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/11-nov-2026-final-cca/11_23_26_final-city-commission-agenda.pdf)
 - [Month agendas folder](https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/November-2026)
