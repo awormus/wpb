@@ -662,3 +662,8 @@ Add a new row (newest first) for each fetch:
 - GET https://awormus.github.io/wpb/calendar.ics: 200, 167038 bytes, 115 VEVENTs, SHA-256 5d796574dc8592ad… (matches docs/ and content/ copies, byte-identical).
 - GET https://awormus.github.io/wpb/calendar/: 200, 98722 bytes.
 - No writes to any external system.
+
+## 2026-12-07 9:23 AM ET — Riley: DAC Dec 9 correction email (Grok Bot relay)
+- GET https://www.wpb.org/Events-Folder/2026/120926-DAC via curl: 403, 408 bytes (block page; nothing used).
+- GET same URL via web fetch tool: page content returned; lists "Wednesday, December 09, 2026 | 09:00 AM", City Hall, City Commission Chambers, 401 Clematis St, 33401. Used to confirm date/time.
+- No writes to any external system.
