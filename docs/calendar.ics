@@ -127,14 +127,14 @@ URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-meeting-2026-12-07@awormus.github.io
-DTSTAMP:20261126T142200Z
+DTSTAMP:20261207T140000Z
 DTSTART;TZID=America/New_York:20261207T170000
 DTEND;TZID=America/New_York:20261207T235900
-SUMMARY:City Commission Meeting — DRAFT agenda available
+SUMMARY:City Commission Meeting — Final agenda available
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
-DESCRIPTION:DRAFT agenda posted (retrieved 2026-11-26): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-draft-city-commission-agendas/12-dec-2026-draft-cca/12_07_26_draft-city-commission-agenda.pdf Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page and confirmed in the Mayor's Insider Newsletter for Thanksgiving Week\, 2026 (published 2026-11-25\, retrieved 2026-11-26): Monday\, December 7\, 2026\, at 5 p.m. in City Hall\, 401 Clematis Street. End time 11:59 PM is the City's listed placeholder\, not an expected end. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas Source: City email "News & Events in the City of West Palm Beach" (Nov 25\, 2026)\; Mayor's Insider Newsletter: https://www.wpb.org/News-Folder/News-2026/112526-Mayors-Insider.
-URL:https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-draft-city-commission-agendas/12-dec-2026-draft-cca/12_07_26_draft-city-commission-agenda.pdf
-SEQUENCE:1
+DESCRIPTION:Final agenda posted (retrieved 2026-12-07): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf Earlier DRAFT agenda (retrieved 2026-11-26): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-draft-city-commission-agendas/12-dec-2026-draft-cca/12_07_26_draft-city-commission-agenda.pdf Summary on this site: https://awormus.github.io/wpb/commission/2026-12-07/ No pass/fail sheet posted yet. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page and confirmed in the Mayor's Insider Newsletter for Thanksgiving Week\, 2026 (published 2026-11-25\, retrieved 2026-11-26): Monday\, December 7\, 2026\, at 5 p.m. in City Hall\, 401 Clematis Street. End time 11:59 PM is the City's listed placeholder\, not an expected end. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas Source: City email "News & Events in the City of West Palm Beach" (Nov 25\, 2026)\; Mayor's Insider Newsletter: https://www.wpb.org/News-Folder/News-2026/112526-Mayors-Insider.
+URL:https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-17@awormus.github.io
@@ -1171,13 +1171,25 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-worksession-2026-12-14@awormus.github.io
-DTSTAMP:20261123T140500Z
+DTSTAMP:20261207T140000Z
 DTSTART;TZID=America/New_York:20261214T100000
 DTEND;TZID=America/New_York:20261214T120000
-SUMMARY:Mayor/Commission Work Session
+SUMMARY:Mayor/Commission Work Session — CANCELED
 CATEGORIES:Commission
-DESCRIPTION:Listed on the City's Meetings & Agendas page (retrieved 2026-11-23). Monday Dec 14\, 10 a.m.-12 p.m.; no location listed. Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+DESCRIPTION:Marked Canceled on the City Meetings & Agendas page (retrieved 2026-12-07). Listed on the City's Meetings & Agendas page (retrieved 2026-11-23). Monday Dec 14\, 10 a.m.-12 p.m.; no location listed. Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
 URL:https://www.wpb.org/Our-City/Meetings-Agendas
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cc-special-2026-12-14@awormus.github.io
+DTSTAMP:20261207T140000Z
+DTSTART;TZID=America/New_York:20261214T170000
+DTEND;TZID=America/New_York:20261214T235900
+SUMMARY:Special City Commission Meeting — Charter Amendment Consideration — Agenda not published yet
+LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Commission
+DESCRIPTION:Listed on the City's Meetings & Agendas page and event page (retrieved 2026-12-07): https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote Monday Dec 14\, 5:00 p.m.\, Commission Chambers\, 401 Clematis Street. Agenda is not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas End time 11:59 PM is a placeholder\, not an expected end.
+URL:https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-pb-meeting-2026-12-15@awormus.github.io
