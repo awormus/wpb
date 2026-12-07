@@ -667,3 +667,4 @@ Add a new row (newest first) for each fetch:
 - GET https://www.wpb.org/Events-Folder/2026/120926-DAC via curl: 403, 408 bytes (block page; nothing used).
 - GET same URL via web fetch tool: page content returned; lists "Wednesday, December 09, 2026 | 09:00 AM", City Hall, City Commission Chambers, 401 Clematis St, 33401. Used to confirm date/time.
 - No writes to any external system.
+- 9:24 AM ET: GitHub Pages builds/latest (gh api, read-only): built ffed6ae, 36719 ms. Live /calendar.ics 200, 167495 bytes, SHA-256 67b03f64166971d3… matches repo; live /calendar/ 200, 98924 bytes, correction note present.
