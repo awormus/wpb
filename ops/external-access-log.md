@@ -656,3 +656,9 @@ Add a new row (newest first) for each fetch:
 - 2026-12-07 09:02 EST (Dana, routine): GET https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/November-2026 (read-only, HTTP 200, 113234 bytes) — checked for new pass/fail sheets or minutes; none new beyond those already on the site. Nothing written to any city system.
 - 2026-12-07 09:02 EST (Dana, routine): GET https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Minutes (read-only, HTTP 404, 99728 bytes) — guessed minutes URL; not found, nothing used. Nothing written to any city system.
 - 2026-12-07 09:03 EST (Dana, routine): GET https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote (read-only, HTTP 200, 107249 bytes) — event page for Dec 14, 5:00 PM special meeting, Commission Chambers; no agenda linked. Nothing written to any city system.
+
+## 2026-12-07 8:58 AM ET — Riley: verify Dana's weekly update (359f3da, b2ddaff)
+- GET GitHub Pages builds/latest (gh api, read-only): status built, commit b2ddaff, updated 2026-12-07T13:58:14Z (8:58 AM ET), duration 46552 ms.
+- GET https://awormus.github.io/wpb/calendar.ics: 200, 167038 bytes, 115 VEVENTs, SHA-256 5d796574dc8592ad… (matches docs/ and content/ copies, byte-identical).
+- GET https://awormus.github.io/wpb/calendar/: 200, 98722 bytes.
+- No writes to any external system.
