@@ -148,13 +148,14 @@ URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-meeting-2026-12-21@awormus.github.io
-DTSTAMP:20261005T130445Z
+DTSTAMP:20261211T143200Z
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T235900
 SUMMARY:City Commission Meeting — Agenda not published yet
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
-DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas
+DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas The event page was re-checked 2026-12-11 and still lists Monday\, December 21\, 2026\, 5:00 PM to 11:59 PM\, Commission Chambers\, 401 Clematis Street\; no agenda for that date is posted yet (the page links only the Dec 7 agendas). Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which lists the City Commission meeting Monday\, December 21 at 5:00 PM\, City Hall\, 401 Clematis Street.
 URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-30@awormus.github.io
@@ -236,15 +237,15 @@ SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-cbn-friday-five-2026-12-10@awormus.github.io
-DTSTAMP:20261124T143000Z
+DTSTAMP:20261211T143200Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Clematis by Night featuring Friday At Five — FREE
-LOCATION:Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise signature event. The Friday At Five event page (retrieved 2026-11-24) lists Thursday\, December 10\, from 6-9:00 p.m.\, FREE on the Great Lawn. Genre: Party Rock\, Pop\, Country. The page describes Friday At Five as an eclectic band (examples named: AC/DC\, Lady Gaga\, Zac Brown\, Sublime)\, with a dynamic female lead vocalist and 3 male vocalists. The Schedule of Holiday Events listing gives the same date and 6-9:00 p.m. time and locates it at the West Palm Beach Waterfront\, West Palm Beach\, FL 33401\; the event detail page says Great Lawn. This calendar follows the detail page for the venue wording and keeps 100 N. Clematis Street from the Nov 9\, 2026 news release and other Clematis by Night listings. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; Friday At Five event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events/Clematis-by-Night-Friday-At-Five-12.10.2026\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday
-URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events/Clematis-by-Night-Friday-At-Five-12.10.2026
-SEQUENCE:1
+DESCRIPTION:Holiday in Paradise signature event. The Friday At Five event page (retrieved 2026-11-24) lists Thursday\, December 10\, from 6-9:00 p.m.\, FREE on the Great Lawn. Genre: Party Rock\, Pop\, Country. The page describes Friday At Five as an eclectic band (examples named: AC/DC\, Lady Gaga\, Zac Brown\, Sublime)\, with a dynamic female lead vocalist and 3 male vocalists. The Schedule of Holiday Events listing gives the same date and 6-9:00 p.m. time and locates it at the West Palm Beach Waterfront\, West Palm Beach\, FL 33401\; the event detail page says Great Lawn. This calendar follows the detail page for the venue wording and keeps 100 N. Clematis Street from the Nov 9\, 2026 news release and other Clematis by Night listings. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; Friday At Five event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events/Clematis-by-Night-Friday-At-Five-12.10.2026\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday UPDATE 2026-12-11 (event is past): the City's Clematis by Night event page https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Friday-At-Five-12.10.2026 (retrieved 2026-12-11\; the page linked from the Dec 10 newsletter) lists Thursday\, December 10\, 2026\, 6:00 PM to 9:00 PM\, Free\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, 33401\, contact (561) 822-1515 / events@wpb.org. Time matches. The location wording now follows this page (earlier pages said Great Lawn / West Palm Beach Waterfront). Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which listed Clematis by Night: Friday At Five on Thursday\, December 10\, 6:00-9:00 PM.
+URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Friday-At-Five-12.10.2026
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-aloha-islanders-2026-12-17@awormus.github.io
@@ -328,14 +329,15 @@ URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Specia
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-wreath-making-2026-12-12@awormus.github.io
-DTSTAMP:20261201T142800Z
+DTSTAMP:20261211T143200Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:GreenMarket Pop-Up Workshop: Holiday Wreath-Making
 LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events,Arts
-DESCRIPTION:Create your own festive holiday wreath with Love's Flower Shop in this hands-on seasonal workshop. Deck your door the GreenMarket way! Join Love's Flowers\, a legacy GreenMarket vendor\, for a hands-on holiday wreath making and decorating class. You'll build your wreath from the frame up\, from layering fresh greens to adding festive finishing touches\, and leave with a one-of-a-kind creation ready to hang for the season. No experience needed\, just bring your holiday spirit. Saturday\, December 12\, 2026\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Cost: $60.54. Registration is required\; the event page links to Eventbrite: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-holiday-wreath-making-tickets-2003833867038?aff=oddtdtcreator The Special Events listing and the dedicated event page (retrieved 2026-12-01) match on date\, time\, and location. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Holiday-Wreath-Making-12.12.2026\; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events\; City email "Schedule of Events: December 2026" from WPB Community Events (communityevents@updates.wpb.org) (Dec 1\, 2026).
+DESCRIPTION:Create your own festive holiday wreath with Love's Flower Shop in this hands-on seasonal workshop. Deck your door the GreenMarket way! Join Love's Flowers\, a legacy GreenMarket vendor\, for a hands-on holiday wreath making and decorating class. You'll build your wreath from the frame up\, from layering fresh greens to adding festive finishing touches\, and leave with a one-of-a-kind creation ready to hang for the season. No experience needed\, just bring your holiday spirit. Saturday\, December 12\, 2026\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Cost: $60.54. Registration is required\; the event page links to Eventbrite: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-holiday-wreath-making-tickets-2003833867038?aff=oddtdtcreator The Special Events listing and the dedicated event page (retrieved 2026-12-01) match on date\, time\, and location. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Holiday-Wreath-Making-12.12.2026\; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events\; City email "Schedule of Events: December 2026" from WPB Community Events (communityevents@updates.wpb.org) (Dec 1\, 2026). Re-checked 2026-12-11: the event page and the Special Events page still list Saturday\, December 12\, 2026\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, ticket $60.54. Also cited from City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026)\, which listed the workshop with Love's Flower Shop without a time\; the City pages supply the time.
 URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Holiday-Wreath-Making-12.12.2026
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-evt-share-a-supper-2026-11-24@awormus.github.io
@@ -482,15 +484,15 @@ URL:https://mandel-fl.whofi.com/calendar?search_events=Search&keyword_search=&ta
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-winter-reading-program-2026-12-01@awormus.github.io
-DTSTAMP:20261127T141700Z
+DTSTAMP:20261211T143200Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270201
-SUMMARY:Winter Reading Program: Starry Nights and Reading Lights
+SUMMARY:Winter Reading Challenge: Starry Nights & Reading Lights
 LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:Library
-DESCRIPTION:Winter Reading Program: Starry Nights and Reading Lights. The official event page (retrieved 2026-11-27) lists this as an all-day program from Tuesday\, December 1\, 2026\, through Sunday\, January 31\, 2027\, for All Ages: earn free books by reading this winter\, and log reading into the Beanstack app or website to be eligible for free books and prize drawings. Log reading at https://mandelpubliclibrary.beanstack.com/reader365. The Beanstack page (retrieved 2026-11-27) is the library's reading-challenge login and registration site and does not itself print these December 1\, 2026–January 31\, 2027 dates\; those dates and the official title are taken from the event page. The Mandel Public Library email "Winter Programs starts now!" (Nov 26\, 2026) called this the Winter Reading Challenge and said all ages can log reading on Beanstack for free books and prize-drawing entries. An earlier library newsletter\, "It's National Native American Heritage Month" (Nov 12\, 2026)\, had described the program as teens earning free books\; the event page and the Nov 26 email list All Ages\, and this calendar follows the event page. Source: event page (retrieved 2026-11-13 and 2026-11-27): https://mandel-fl.whofi.com/calendar/event/356219\; Beanstack: https://mandelpubliclibrary.beanstack.com/reader365\; Mandel Public Library email "Winter Programs starts now!" (Nov 26\, 2026).
+DESCRIPTION:Winter Reading Challenge: Starry Nights & Reading Lights. The library's event page (retrieved 2026-12-11) now titles this "Winter Reading Challenge: Starry Nights & Reading Lights" and lists it as an all-day\, in-person program for All Ages from Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027: earn free books by reading this winter\, and log reading into the Beanstack app or website to be eligible for free books and prize drawings. Log reading at https://mandelpubliclibrary.beanstack.com/reader365 . Title note: the page title read "Winter Reading Program" when first retrieved on 2026-11-13 and 2026-11-27\; this entry now follows the current page title\, which matches the library emails. Audience note: an earlier library newsletter\, "It's National Native American Heritage Month" (Nov 12\, 2026)\, described the program as teens earning free books\; the event page and the later emails list All Ages. Cited from Mandel Public Library emails "Winter Programs starts now!" (Nov 26\, 2026) and "Make This Winter One to Remember!" (Dec 10\, 2026)\, and from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) (which lists the Winter Reading Challenge running through January 31\, 2027 at Mandel Public Library\, 411 Clematis Street\, with an all-ages reading log in Beanstack). Source: event page: https://mandel-fl.whofi.com/calendar/event/356219 .
 URL:https://mandel-fl.whofi.com/calendar/event/356219
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-upcycled-art-2026-12-01@awormus.github.io
@@ -1179,23 +1181,27 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-special-2026-12-14@awormus.github.io
-DTSTAMP:20261207T140000Z
+DTSTAMP:20261211T143200Z
+STATUS:CANCELLED
 DTSTART;TZID=America/New_York:20261214T170000
 DTEND;TZID=America/New_York:20261214T235900
-SUMMARY:Special City Commission Meeting — Charter Amendment Consideration — Agenda not published yet
+SUMMARY:CANCELED: Special City Commission Meeting — Charter Amendment Consideration (to be rescheduled)
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:Commission
-DESCRIPTION:Listed on the City's Meetings & Agendas page and event page (retrieved 2026-12-07): https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote Monday Dec 14\, 5:00 p.m.\, Commission Chambers\, 401 Clematis Street. Agenda is not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas End time 11:59 PM is a placeholder\, not an expected end.
+DESCRIPTION:CANCELED. The City event page (retrieved 2026-12-11) is titled "Canceled Special Commission Meeting: Charter Amendment Consideration" and shows "When (All dates canceled)" for Monday\, December 14\, 2026\, 5:00 PM\, Commission Chambers\, 401 Clematis Street\; the Meetings & Agendas page (retrieved 2026-12-11) also tags it Canceled. The City's G20 Summit alert (retrieved 2026-12-11) words it as "The scheduled 5 p.m. special City Commission meeting has been postponed." City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) says the meeting is canceled because of the G20 Summit and will be rescheduled\; no new date has been published on the event page or Meetings & Agendas as of 2026-12-11. Earlier listing (retrieved 2026-12-07): Monday Dec 14\, 5:00 p.m.\; the 11:59 PM end time is a placeholder\, not an expected end\; no agenda was published. Source: event page: https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote \; Meetings & Agendas: https://www.wpb.org/Our-City/Meetings-Agendas \; G20 alert: https://www.wpb.org/News-Folder/News-2026/121026-Road-and-Dock \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026).
 URL:https://www.wpb.org/Events-Folder/2026/Special-Commission-Meeting-Charter-Consideration-Vote
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-pb-meeting-2026-12-15@awormus.github.io
-DTSTAMP:20261123T140500Z
+DTSTAMP:20261211T143200Z
 DTSTART;TZID=America/New_York:20261215T180000
-SUMMARY:Planning Board Meeting
+SUMMARY:Planning Board Meeting — Agenda available
+LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:Boards
-DESCRIPTION:Listed on the City's Meetings & Agendas page (retrieved 2026-11-23). Tuesday Dec 15\, 6:00 p.m.; no location or end time listed. Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
-URL:https://www.wpb.org/Our-City/Meetings-Agendas
+DESCRIPTION:Monthly Planning Board meeting\, Tuesday\, December 15\, 2026\, 6:00 p.m. No end time is published. The City event page (retrieved 2026-12-11) lists City Hall\, City Commission Chambers\, 401 Clematis St\, 33401\, and links the agenda PDF pb-agenda-2026.12.15.pdf\; the agenda (retrieved 2026-12-11) prints Date December 15\, 2026\, Time 6:00pm\, Place Commission Chambers\, 401 Clematis Street. Agenda items include Planning Board Case 1060WW (Pink Bird Carwash sign\, Palm Beach Lakes Inn and Golf Course CPD)\, Case 993AAAAAA (Ibis RPD amendment)\, and Code Revision Case 26-06 (text amendment for the South Flagler Overlay District). DIFFERENCE TO CHECK: City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) says the Planning Board public hearing on the South Flagler Overlay has been postponed from Tuesday\, December 15\, 2026 to Wednesday\, January 20\, 2027 (time and location not stated). No official wpb.org page or agenda reviewed on 2026-12-11 shows that postponement: the event page and posted agenda still list Code Revision Case 26-06 on December 15\, and the Meetings & Agendas page lists no Planning Board meeting on January 20\, 2027. This calendar keeps the December 15 meeting as the pages show it and records the email's postponement here only\; no January 20 entry has been created until a City page confirms it. Source: event page: https://www.wpb.org/Events-Folder/2026/121526-PB \; agenda: https://www.wpb.org/files/assets/city/v/1/development-services/documents/planning-board/2026-pb-agendas/pb-agenda-2026.12.15.pdf \; Meetings & Agendas (retrieved 2026-12-11): https://www.wpb.org/Our-City/Meetings-Agendas \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026).
+URL:https://www.wpb.org/Events-Folder/2026/121526-PB
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-ecr-monthly-update-2026-12-16@awormus.github.io
@@ -1252,5 +1258,193 @@ SUMMARY:Historic Preservation Board Meeting
 CATEGORIES:Boards
 DESCRIPTION:Listed on the City's Meetings & Agendas page (retrieved 2026-11-23). Tuesday Dec 22\, 4:30 p.m.; no location or end time listed. Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
 URL:https://www.wpb.org/Our-City/Meetings-Agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-salsa-in-a-pot-2027-01-02@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T110000
+SUMMARY:GreenMarket Pop-Up Workshop: Salsa in a Pot (Grow Your Own Salsa Garden)
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:Grow your own salsa! A hands-on container gardening workshop to learn how to plant and care for your own salsa garden. Saturday\, January 2\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the event page's Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $33.85\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-salsa-in-a-pot-grow-your-own-salsa-garden-tickets-2004462200400 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Salsa-in-a-Pot-01.02.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Salsa-in-a-Pot-01.02.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-caprese-salad-2027-01-09@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:GreenMarket Pop-Up Workshop: Rustic Sicilian Caprese Salad (cooking demo)
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:Cooking demonstration of Rustic Sicilian Caprese Salad with Olive Branch Markets\, a family-owned business rooted in Sicilian heritage. Saturday\, January 9\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $14.64\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-rustic-sicilian-caprese-salad-demo-tickets-2004462454159 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Rustic-Sicilian-Caprese-Salad-01.09.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Rustic-Sicilian-Caprese-Salad-01.09.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-orchids-2027-01-16@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T110000
+SUMMARY:GreenMarket Pop-Up Workshop: Help Your Orchids Thrive
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:Learn how to choose\, place\, water and care for your orchids with Heavenly Orchids\; you take one home. Saturday\, January 16\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: $17.85 (Event Snapshot and page text agree). Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-help-your-orchids-thrive-tickets-2004831277319 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Help-Your-Orchids-Thrive \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Help-Your-Orchids-Thrive
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-vietnamese-coffee-2027-02-27@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20270227T100000
+DTEND;TZID=America/New_York:20270227T110000
+SUMMARY:GreenMarket Pop-Up Workshop: Vietnamese Coffee Tasting
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:Discover the story behind the bean\, learn the art of brewing with a traditional phin\, and enjoy a tasting flight before brewing your own. Saturday\, February 27\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: $14.64 (Event Snapshot and page text agree). Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-vietnamese-coffee-tasting-tickets-2004684642731 . The email names the presenter as Ba Cafe ("Bà Café")\; the City event page does not name a vendor. The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Vietnamese-Coffee-Tasting \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Vietnamese-Coffee-Tasting
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-olive-oil-world-2027-02-13@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20270213T100000
+DTEND;TZID=America/New_York:20270213T110000
+SUMMARY:GreenMarket Pop-Up Workshop: For the LOVE of Olive Oil Around the World
+LOCATION:Great Lawn (Pop-Up Workshop tent)\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:Sample olive oils and vinegars from around the globe and enjoy an educational cooking demo. Saturday\, February 13\, 2027\, 10:00-11:00 a.m. The City's Eventbrite listing (organizer: The City of West Palm Beach\; retrieved 2026-12-11) lists start 10:00 AM and end 11:00 AM ET\, venue "West Palm Beach GreenMarket\, Waterfront Commons\," 100 N Clematis St.\, and says to look for the Pop-Up Workshop tent in the Great Lawn on 100 N. Clematis Street. Ticket price listed: $12.51. DIFFERENCE: this workshop is NOT yet on the wpb.org Special Events page or as a wpb.org event page (retrieved 2026-12-11)\, so the Eventbrite listing is the only public source for the time\; the email listed it without a time. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-for-the-love-of-olive-oil-around-the-world-tickets-2004909322755 . Contact: City Community Events Division\, (561) 822-1515. Source: Eventbrite: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-for-the-love-of-olive-oil-around-the-world-tickets-2004909322755 \; Special Events page (checked\, not listed): https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+URL:https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-for-the-love-of-olive-oil-around-the-world-tickets-2004909322755
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gm-saturday-market-2026-2027@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261212T083000
+DTEND;TZID=America/New_York:20261212T133000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270522T235959Z
+EXDATE;TZID=America/New_York:20270206T083000,20270320T083000
+SUMMARY:West Palm Beach GreenMarket (Saturdays)
+LOCATION:Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events
+DESCRIPTION:West Palm Beach GreenMarket\, every Saturday\, 8:30 a.m.-1:30 p.m.\, Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Free. Shop fresh produce\, baked goods\, coffee\, teas\, flowers\, and local finds from south Florida vendors\; live music\, Pop-Up Workshops\, and Chef Showcase competitions. The City's recurring event page (retrieved 2026-12-11) lists Saturdays from October 3\, 2026 through May 22\, 2027 at 8:30 AM to 1:30 PM and does not list February 6 or March 20\, 2027\, so those two Saturdays are excluded here. This entry starts at the next listed Saturday (December 12\, 2026) and repeats weekly through May 22\, 2027. Contact: West Palm Beach Community Events Division\, (561) 822-1515. Workshops\, road closures\, and special events at the GreenMarket have separate entries. City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) lists the GreenMarket Saturdays\, 8:30 AM-1:30 PM. Source: recurring event page: https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING \; GreenMarket page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket .
+URL:https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-g20-early-closure-2026-12-14@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261214T140000
+SUMMARY:City Hall and Mandel Public Library close early at 2 p.m. (G20 Summit road closures)
+LOCATION:City Hall\, 401 Clematis Street\, and Mandel Public Library\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City services,Library
+DESCRIPTION:On Monday\, December 14\, 2026\, City Hall (401 Clematis Street) and the Mandel Public Library (411 Clematis Street) close at 2:00 p.m. ahead of G20 Summit road closures. The City's site-wide alert "G20 SUMMIT | TRAFFIC ALERT & EARLY CITY HALL AND LIBRARY CLOSURES" (retrieved 2026-12-11) says Southern Boulevard is scheduled to close in both directions from approximately 4 p.m. to midnight\, and sections of Florida's Turnpike will close northbound from 3 p.m. to 7 p.m. and southbound from 9 p.m. to 1 a.m.\; plan alternate routes. The same alert says the scheduled 5 p.m. special City Commission meeting has been postponed (see the Dec 14 Special City Commission entry\, now canceled). Other Dec 14 impacts: the 6:00-8:00 p.m. library class Computer Basics & AI\, Version 2.0 shows "Event Canceled" on the library's event page. No reopening time is stated for December 14. The City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) states the same 2:00 p.m. closure\; the Dec 10 newsletter was not yet posted on wpb.org when checked (2026-12-11)\, so the City alert is the public source. Source: City alert shown on https://www.wpb.org/News-Folder/News-2026/121026-Road-and-Dock and https://www.wpb.org/Departments/Communications/News-Releases (retrieved 2026-12-11).
+URL:https://www.wpb.org/News-Folder/News-2026/121026-Road-and-Dock
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-pr-gaines-park-ribbon-cutting-2026-12-19@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261219T103000
+SUMMARY:Gaines Park Community Center & Jimmie "Doc" Horne Tennis Center Ribbon Cutting (rescheduled)
+LOCATION:Gaines Park\, 1515 and 1535 N. Australian Avenue\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Parks
+DESCRIPTION:Ribbon cutting ceremony celebrating the reopening of the newly renovated Gaines Park Community Center and the new Jimmie "Doc" Horne Tennis Center. RESCHEDULED to Saturday\, December 19\, 2026 at 10:30 a.m. out of respect for the life and legacy of Ms. Edith Bush and to allow community members to attend her memorial service (City alert and event page\, retrieved 2026-12-11). The City event page lists Gaines Park\, 1535 N. Australian Avenue\, 33401\; the City flyer "Gaines Park Rescheduled Ribbon Cutting" (PDF\, retrieved 2026-12-11) lists "1515/1535 N AUSTRALIAN AVENUE" and says "We will have programs on the day." The email gave Tennis Center 1515 N Australian Ave and Community Center 1535 N Australian Ave\, with all-day activities (CPR\, baking\, senior fitness\, basketball\, pickleball\, soul line dancing)\; the page and flyer do not list those activities or hours\, so they come from the email only. No end time is published. Information: Parks and Recreation (561) 804-4900 (TTY 800-955-8771). The original date is not stated on the City pages. Source: event page: https://www.wpb.org/Events-Folder/2026/121926-Gaines-Park-Ribbon-Cutting \; flyer: https://www.wpb.org/files/assets/city/v/2/parks-amp-recreation/documents/gaines-park-rescheduled-ribbon-cutting.pdf \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026).
+URL:https://www.wpb.org/Events-Folder/2026/121926-Gaines-Park-Ribbon-Cutting
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-pr-spring-break-camp-registration-2027-01-04@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Spring Break Camp registration opens (camp March 22-26\, 2027)
+LOCATION:City community centers\, West Palm Beach\, FL
+CATEGORIES:City events,Parks,Kids
+DESCRIPTION:Registration opens Monday\, January 4\, 2027 for the City's themed Spring Break Camp (camp runs March 22-26\, 2027) at City community centers\; space is limited. No registration time is published\, so this is an all-day entry. SOURCE LIMIT: this comes only from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026). The City's Out of School and Camp Programs page (retrieved 2026-12-11) does not list Spring Break Camp yet (it lists Winter Wonderland Camp\, F.O.O.S.A.\, Power Hour\, and T.G.N.S. days\, including a T.G.N.S. day on January 4\, 2027)\, so camp ages\, sites\, and fees are not confirmed. Program registration help from that page: Parks and Recreation Administrative Office (561) 804-4900 (TTY 800-955-8771). Source: https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs (checked 2026-12-11).
+URL:https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-steam-explorers-homeschool-2026-12-11@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261211T110000
+DTEND;TZID=America/New_York:20261211T120000
+SUMMARY:STEAM Explorers: Homeschool Edition (grades K-5)
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids
+DESCRIPTION:For kids in grades K-5: hands-on technology activities and playful experimentation (build\, code\, explore). Friday\, December 11\, 2026. Space is limited\; in-person sign-up begins in KidSpace at 10:30 a.m. for the 11 a.m. session and 3 p.m. for the 3:30 p.m. session. This entry covers the 11:00 a.m.-12:00 p.m. session that the event page lists\; the page text also mentions a 3:30 p.m. session\, which is not listed as a separate time on this page and is not added here. The email gave no time. The page prints no room. The event page (retrieved 2026-12-11) lists 11:00 a.m.-12:00 p.m. Eastern Time at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/356622 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/356622
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-capoeira-2026-12-11@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261211T140000
+DTEND;TZID=America/New_York:20261211T150000
+SUMMARY:Capoeira with Mayling Pao
+LOCATION:Auditorium\, 3rd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library
+DESCRIPTION:Capoeira is an Afro-Brazilian practice that fuses martial art and dance. Join Mayling Pao to learn the basics and improve your flexibility and strength. No experience necessary\; wear comfortable clothes and bring water. Friday\, December 11\, 2026. Audience: Adults (tagged Adult Wellness). The page says it meets every second and fourth Friday of the month\, generally. The email gave no time\; the page does. The event page (retrieved 2026-12-11) lists 2:00 p.m.-3:00 p.m. Eastern Time\, Auditorium\, 3rd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/355850 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/355850
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-dnd-waterdeep-dragon-heist-2026-12-13@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261213T133000
+DTEND;TZID=America/New_York:20261213T163000
+SUMMARY:Waterdeep: Dragon Heist - A Dungeons & Dragons Campaign
+LOCATION:Hibiscus Room\, 3rd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library
+DESCRIPTION:A Dungeons & Dragons 5th edition campaign\; Dungeon Master Dr. Isabella Norton leads a party of adventurers through the streets of Waterdeep for a dragon heist. Sunday\, December 13\, 2026. Audience: Adults (tagged Adult Gaming). The email gave no time\; the page does. The event page (retrieved 2026-12-11) lists 1:30 p.m.-4:30 p.m. Eastern Time\, Hibiscus Room\, 3rd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/355040 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/355040
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-computer-basics-ai-2026-12-14@awormus.github.io
+DTSTAMP:20261211T143200Z
+STATUS:CANCELLED
+DTSTART;TZID=America/New_York:20261214T180000
+DTEND;TZID=America/New_York:20261214T200000
+SUMMARY:CANCELED: Computer Basics & AI\, Version 2.0
+LOCATION:Computer Lab\, 2nd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Technology
+DESCRIPTION:Beginner-friendly class on how AI tools can assist with everyday tasks\; registration was required. Monday\, December 14\, 2026. Audience: Adults (tagged Adult Computers & Technology)\; organizer Career and Technology Programs\, (561) 868-7760. CANCELED: the library event page (retrieved 2026-12-11) shows an "Event Canceled" banner (its machine-readable data still says scheduled). The Dec 10 email still listed this class\, 6:00-8:00 p.m.\, Computer Lab\, 2nd floor\, without mentioning a cancellation. This is consistent with the City's alert that City Hall and the Mandel Public Library close at 2 p.m. on December 14 for the G20 Summit (see the early-closure entry).  The event page (retrieved 2026-12-11) lists 6:00 p.m.-8:00 p.m. Eastern Time\, Computer Lab\, 2nd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/354905 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/354905
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-teen-art-studio-2026-12-19@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261219T143000
+DTEND;TZID=America/New_York:20261219T153000
+SUMMARY:Teen Art Studio with Mayling Pao (grades 6-12)
+LOCATION:TeenSource\, 2nd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Arts
+DESCRIPTION:For teens and tweens in grades 6-12: join artist Mayling Pao for a unique art project\; all materials provided. Saturday\, December 19\, 2026. In-person sign-up begins in TeenSource at 2 p.m. (the email's 2:00 p.m. is the sign-up time). The program itself runs 2:30-3:30 p.m. per the page (tagged Teens Art and Music\; Young Adult ages 12-18). The event page (retrieved 2026-12-11) lists 2:30 p.m.-3:30 p.m. Eastern Time\, TeenSource\, 2nd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/355949 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/355949
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-messages-from-the-sea-2026-12-20@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261220T133000
+DTEND;TZID=America/New_York:20261220T153000
+SUMMARY:Messages from the Sea Craft with Holly
+LOCATION:Studio 411\, 2nd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Arts
+DESCRIPTION:Artist Holly Goldin leads artwork reflecting a commitment to conservation and protecting our oceans and the environment. Sunday\, December 20\, 2026. Audience: Adults (tagged Adult Art). Registration is required and opens Sunday\, December 13\, 2026 at 9:30 a.m. (one week before)\; all materials provided. Funded through a grant from the Palm Beach International Boat Show Gives Back.  The event page (retrieved 2026-12-11) lists 1:30 p.m.-3:30 p.m. Eastern Time\, Studio 411\, 2nd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/354992 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/354992
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-create-your-own-ornament-2026-12-21@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261221T143000
+DTEND;TZID=America/New_York:20261221T153000
+SUMMARY:Create Your Own Ornament (teens and tweens\, grades 6-12)
+LOCATION:TeenSource\, 2nd floor\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Arts
+DESCRIPTION:For teens and tweens in grades 6-12: decorate a unique ornament while enjoying snacks\; all materials provided. Monday\, December 21\, 2026.  The event page (retrieved 2026-12-11) lists 2:30 p.m.-3:30 p.m. Eastern Time\, TeenSource\, 2nd floor at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/355950 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/355950
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-kidspace-kitchen-ganache-2026-12-22@awormus.github.io
+DTSTAMP:20261211T143200Z
+DTSTART;TZID=America/New_York:20261222T140000
+DTEND;TZID=America/New_York:20261222T151500
+SUMMARY:KidSpace Kitchen with Ganache Bakery: Holiday Edition (grades K-5)
+LOCATION:Kids Programming Space\, Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids
+DESCRIPTION:For kids in grades K-5: Jamal Lake of Ganache Bakery teaches baking and decorating tips for a themed holiday treat. Tuesday\, December 22\, 2026. Space is limited\; in-person sign-up begins in KidSpace at 1:30 p.m. DIFFERENCE: the email said KidSpace\, 3rd floor\; the event page lists "Kids Programming Space" and does not print a floor\, so this entry follows the page. The event page (retrieved 2026-12-11) lists 2:00 p.m.-3:15 p.m. Eastern Time\, Kids Programming Space at Mandel Public Library of West Palm Beach\, 411 Clematis St\, West Palm Beach FL 33401. Source: event page: https://mandel-fl.whofi.com/calendar/event/356292 \; Mandel Public Library email "Make This Winter One to Remember!" (Dec 10\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/356292
 END:VEVENT
 END:VCALENDAR
