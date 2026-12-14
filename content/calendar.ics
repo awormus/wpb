@@ -127,14 +127,14 @@ URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-meeting-2026-12-07@awormus.github.io
-DTSTAMP:20261207T140000Z
+DTSTAMP:20261214T140000Z
 DTSTART;TZID=America/New_York:20261207T170000
 DTEND;TZID=America/New_York:20261207T235900
-SUMMARY:City Commission Meeting — Final agenda available
+SUMMARY:City Commission Meeting — Final agenda and pass/fail available
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
-DESCRIPTION:Final agenda posted (retrieved 2026-12-07): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf Earlier DRAFT agenda (retrieved 2026-11-26): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-draft-city-commission-agendas/12-dec-2026-draft-cca/12_07_26_draft-city-commission-agenda.pdf Summary on this site: https://awormus.github.io/wpb/commission/2026-12-07/ No pass/fail sheet posted yet. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page and confirmed in the Mayor's Insider Newsletter for Thanksgiving Week\, 2026 (published 2026-11-25\, retrieved 2026-11-26): Monday\, December 7\, 2026\, at 5 p.m. in City Hall\, 401 Clematis Street. End time 11:59 PM is the City's listed placeholder\, not an expected end. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas Source: City email "News & Events in the City of West Palm Beach" (Nov 25\, 2026)\; Mayor's Insider Newsletter: https://www.wpb.org/News-Folder/News-2026/112526-Mayors-Insider.
+DESCRIPTION:Pass/fail agenda posted (retrieved 2026-12-14): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-12-dec-pfa/pf-12_07_26-city-commission-agenda.pdf It records items 10.1 and 10.2 continued and item 8.4 pulled from consent and continued to December 21\, 2026 (summary: https://awormus.github.io/wpb/commission/2026-12-07/). Final agenda posted (retrieved 2026-12-07): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf Earlier DRAFT agenda (retrieved 2026-11-26): https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-draft-city-commission-agendas/12-dec-2026-draft-cca/12_07_26_draft-city-commission-agenda.pdf Summary on this site: https://awormus.github.io/wpb/commission/2026-12-07/ No pass/fail sheet posted yet. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page and confirmed in the Mayor's Insider Newsletter for Thanksgiving Week\, 2026 (published 2026-11-25\, retrieved 2026-11-26): Monday\, December 7\, 2026\, at 5 p.m. in City Hall\, 401 Clematis Street. End time 11:59 PM is the City's listed placeholder\, not an expected end. December agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas Source: City email "News & Events in the City of West Palm Beach" (Nov 25\, 2026)\; Mayor's Insider Newsletter: https://www.wpb.org/News-Folder/News-2026/112526-Mayors-Insider.
 URL:https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf
-SEQUENCE:2
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-17@awormus.github.io
@@ -153,9 +153,9 @@ DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T235900
 SUMMARY:City Commission Meeting — Agenda not published yet
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
-DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas The event page was re-checked 2026-12-11 and still lists Monday\, December 21\, 2026\, 5:00 PM to 11:59 PM\, Commission Chambers\, 401 Clematis Street\; no agenda for that date is posted yet (the page links only the Dec 7 agendas). Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which lists the City Commission meeting Monday\, December 21 at 5:00 PM\, City Hall\, 401 Clematis Street.
+DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas The event page was re-checked 2026-12-11 and still lists Monday\, December 21\, 2026\, 5:00 PM to 11:59 PM\, Commission Chambers\, 401 Clematis Street\; no agenda for that date is posted yet (the page links only the Dec 7 agendas; re-checked 2026-12-14 with the same result). The Dec 7 pass/fail agenda records Ordinance 5189-26 (10.1) and Resolution 280-26 (10.2) continued to this meeting and item 8.4 (Resolutions 282-26 and 283-26\, Fern Street) pulled from consent and continued to December 21\, 2026: https://awormus.github.io/wpb/commission/2026-12-07/ Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which lists the City Commission meeting Monday\, December 21 at 5:00 PM\, City Hall\, 401 Clematis Street.
 URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-30@awormus.github.io
@@ -1456,5 +1456,57 @@ LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm 
 CATEGORIES:Boards
 DESCRIPTION:Monthly Historic Preservation Board meeting\, Wednesday\, December 16\, 2026\, 4:30 p.m. No end time is published. The City event page (retrieved 2026-12-12) lists Next date Wednesday\, December 16\, 2026\, 4:30 PM\, City Hall\, City Commission Chambers\, 401 Clematis St\, 33401\, and links the final packet final-packet-hpb-12.16.26.pdf (staff reports\; file dated Dec 11\, 2026). The agenda inside the packet prints Date December 16\, 2026\, Time 4:30 pm\, Place Commission Chambers\, 401 Clematis Street\, notes that staff reports will be available on the Friday before the meeting\, and lists the minutes for December 8\, 2026 as continued to the January 26\, 2027 meeting. The packet cover memo says the meeting is also streamed through the City's usual media channels and public comments can be made in person. Meetings & Agendas (retrieved 2026-12-12) lists the same date\, time\, and location. The event page\, agenda\, and email agree\; no difference found. NOTE: the calendar also has an older entry\, wpb-hpb-meeting-2026-12-22 (Tuesday\, December 22\, 4:30 p.m.\, from the Meetings & Agendas listing retrieved 2026-11-23). As of 2026-12-12\, Meetings & Agendas lists no December 22 Historic Preservation Board meeting and links only the December 16 event page\, so the December 22 entry may be out of date\; it has been left unchanged pending review. Source: event page: https://www.wpb.org/Events-Folder/2026/121626-HPB \; final packet: https://www.wpb.org/files/assets/city/v/1/development-services/documents/historic-preservation-board/2026-hpb-agendas/final-packet-hpb-12.16.26.pdf \; Meetings & Agendas: https://www.wpb.org/Our-City/Meetings-Agendas \; City email "Historic Preservation Board | December Agenda & Staff Reports" from West Palm Beach Development Services (Dec 11\, 2026).
 URL:https://www.wpb.org/Events-Folder/2026/121626-HPB
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-zba-2027-01-07@awormus.github.io
+DTSTAMP:20261214T140000Z
+DTSTART;TZID=America/New_York:20270107T133000
+SUMMARY:Zoning Board of Appeals
+LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Monthly Zoning Board of Appeals meeting\, Thursday Jan 7\, 2027\, 1:30 p.m. (no end time listed)\, per the City's Zoning Board of Appeals event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2027/ZBA Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/ZBA
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-sac-2027-01-12@awormus.github.io
+DTSTAMP:20261214T140000Z
+DTSTART;TZID=America/New_York:20270112T160000
+DTEND;TZID=America/New_York:20270112T173000
+SUMMARY:Sustainability Advisory Committee Meeting
+LOCATION:401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Sustainability Advisory Committee meeting\, Tuesday Jan 12\, 2027\, 4:00-5:30 p.m.\, per the City event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2026/1-12-26-Sustainability-Advisory-Committee-SAC-Meeting Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2026/1-12-26-Sustainability-Advisory-Committee-SAC-Meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-prac-2027-01-12@awormus.github.io
+DTSTAMP:20261214T140000Z
+DTSTART;TZID=America/New_York:20270112T160000
+SUMMARY:Parks and Recreation Advisory Committee
+LOCATION:City Hall - 2nd Floor Planning\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Parks and Recreation Advisory Committee meeting\, Tuesday Jan 12\, 2027\, 4:00 p.m. (no end time listed)\, per the City event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2027/01-12-27 Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/01-12-27
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-dac-2027-01-13@awormus.github.io
+DTSTAMP:20261214T140000Z
+DTSTART;TZID=America/New_York:20270113T090000
+SUMMARY:Downtown Action Committee
+LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Monthly Downtown Action Committee meeting\, Wednesday Jan 13\, 2027\, 9:00 a.m. (no end time listed)\, per the City event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2027/DAC Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/DAC
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lab-2027-01-19@awormus.github.io
+DTSTAMP:20261214T140000Z
+DTSTART;TZID=America/New_York:20270119T120000
+DTEND;TZID=America/New_York:20270119T130000
+SUMMARY:Library Advisory Board Meeting
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Library Advisory Board meeting\, Tuesday Jan 19\, 2027\, 12:00-1:00 p.m.\, per the City event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2027/Library-Advisory-Board-Meeting-2027 Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/Library-Advisory-Board-Meeting-2027
 END:VEVENT
 END:VCALENDAR

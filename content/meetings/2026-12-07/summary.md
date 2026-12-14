@@ -6,8 +6,11 @@ time: "17:00"
 location: "Commission Chambers, 401 Clematis Street, West Palm Beach, FL 33401"
 summary_basis: agenda
 agenda_text: ./agenda.md
-notes: "Scheduled items follow the final agenda (retrieved 2026-12-07). No pass/fail sheet or minutes posted yet, so no outcomes are recorded."
+notes: "Scheduled items follow the final agenda (retrieved 2026-12-07). Outcomes in the Outcomes section are taken from the official pass/fail sheet (retrieved 2026-12-14). Minutes are not posted yet."
 sources:
+  - title: Pass/Fail Agenda — December 7, 2026
+    url: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-12-dec-pfa/pf-12_07_26-city-commission-agenda.pdf
+    retrieved: 2026-12-14
   - title: Final City Commission Agenda — December 7, 2026
     url: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-agendas/2026-final-city-commission-agendas/12-dec-2026-final-cca/12_07_26_final-city-commission-agenda.pdf
     retrieved: 2026-12-07
@@ -20,7 +23,7 @@ sources:
 
 **When:** December 7, 2026, 5:00 PM  
 **Where:** Commission Chambers, 401 Clematis Street  
-**Source:** Official final agenda PDF on wpb.org. Scheduled items only; no pass/fail sheet is posted yet, so no outcomes are recorded.
+**Source:** Official final agenda PDF on wpb.org. Scheduled items from the final agenda; recorded outcomes are in the Outcomes section, from the official pass/fail sheet.
 
 ## Scheduled items (agenda headings, as printed)
 
@@ -43,3 +46,20 @@ sources:
 - **10.3** (Public Hearing): Public Hearing and Second Reading of Ordinance No. 5187-26 regarding a City-initiated amendment to Chapter 78, Article XI, Communication Facilities in the Public Right-of-Way, to reflect the most recent version of Florida Statutes, Section 337.401(7)(d)5.
 - **10.4** (Public Hearing): Public Hearing and First Reading of Ordinance No. 5191-26 authorizing the creation of a 501(c)(3) nonprofit corporation for the purpose of managing the operations of Currie Park and fundraising to support such operations.
 - **11.1** (Appeals): A request by Laura Marolla on behalf of The Laura M. and Anthony D. Marolla Joint Revocable Trust for an appeal of the Historic Preservation Board's decision in Case No. 26-41, for the Certificate of Appropriateness approval entailing exterior finish material change from lap siding to stucco at 421 51st Street.
+
+## Outcomes (from the official pass/fail agenda)
+
+The official pass/fail agenda ([pass-fail.md](./pass-fail.md); retrieved 2026-12-14) records the following headings, as printed:
+
+- **Additions / Deletions / Reorganization of Agenda ([5](./pass-fail.md#item-5)):** "Items 10.1 &10.2 were continued to December 21, 2026, City Commission Meeting; item 8.4 was pulled from the consent agenda for discussion and continued to December 21, 2026."
+- **Proclamation ([6](./pass-fail.md#item-6)):** "PRESENTED"
+- **Appointments ([7](./pass-fail.md#item-7)):** "APPROVED"
+- **Consent Calendar ([8](./pass-fail.md#item-8)):** "ITEMS 8.1, 8.2, 8.3, AND 8.5 WERE APPROVED."
+- **Resolutions ([9](./pass-fail.md#item-9)):** "ALL ITEMS WERE APPROVED."
+- **Public Hearing ([10](./pass-fail.md#item-10)):** "Items 10.1 & 10.2 were continued; Items 10.3 & 10.4 were approved."
+- **Appeals ([11](./pass-fail.md#item-11)):** "Certificate of Appropriateness was denied."
+- **Adjournment ([15](./pass-fail.md#item-15)):** "ADJOURNMENT- 9:10 PM"
+
+## Official documents (on wpb.org — not stored here)
+
+- [Pass/fail agenda PDF (December 7, 2026)](https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-12-dec-pfa/pf-12_07_26-city-commission-agenda.pdf)
