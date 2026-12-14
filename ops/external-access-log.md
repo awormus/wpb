@@ -736,3 +736,10 @@ Add a new row (newest first) for each fetch:
 - 2026-12-14 09:06 EST (Dana weekly routine): GET https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2026-pass-fail-agendas-pfa/2026-12-dec-pfa/pf-12_07_26-city-commission-agenda.pdf (read-only, HTTP 200, 377350 bytes) — City Commission Dec 7 2026 pass/fail agenda PDF; text extracted with pdftotext to /tmp, PDF not stored. Nothing written to any city system.
 - 2026-12-14 09:07 EST (Dana weekly routine): GET https://api.github.com/repos/awormus/wpb/pages/builds/latest (read-only via gh api) — Pages build for commit 6d6de34c954d1fbc28d768da4ec3b2952a232039 status=built, updated 2026-12-14T14:07:24Z. Nothing written to any city system.
 - 2026-12-14 09:07 EST (Dana weekly routine): GET https://awormus.github.io/wpb/calendar/ (read-only, HTTP 200, 116263 bytes), https://awormus.github.io/wpb/commission/2026-12-07/pass-fail.html (HTTP 200, 77763 bytes) and https://awormus.github.io/wpb/calendar.ics (live SHA-256 6cdb171f7cf3082a49af82fa48e506720c0cb12ceb2aabcc5af55a1898433140 matches repo copies, 138 events). Nothing written to any city system.
+
+## 2026-12-14 9:08 AM ET — Riley: verify Dana's weekly update (6d6de34, d20a9de)
+- GET GitHub Pages builds/latest (gh api, read-only): built d20a9de, updated 2026-12-14T14:08:15Z (9:08 AM ET), 32624 ms.
+- GET https://awormus.github.io/wpb/calendar.ics: 200, 204289 bytes, 138 VEVENTs, SHA-256 6cdb171f7cf3082a… matches docs/ and content/ (byte-identical).
+- GET https://awormus.github.io/wpb/calendar/: 200, 116263 bytes.
+- Confirmed today's Dec 14 entries intact: Special City Commission CANCELLED, G20 2 PM early closure, library AI class CANCELLED.
+- No writes to any external system.
