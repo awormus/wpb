@@ -148,14 +148,15 @@ URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-meeting-2026-12-21@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20261218T142600Z
+STATUS:CANCELLED
 DTSTART;TZID=America/New_York:20261221T170000
 DTEND;TZID=America/New_York:20261221T235900
-SUMMARY:City Commission Meeting — Agenda not published yet
+SUMMARY:CANCELED: City Commission Meeting
 LOCATION:Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
-DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas The event page was re-checked 2026-12-11 and still lists Monday\, December 21\, 2026\, 5:00 PM to 11:59 PM\, Commission Chambers\, 401 Clematis Street\; no agenda for that date is posted yet (the page links only the Dec 7 agendas; re-checked 2026-12-14 with the same result). The Dec 7 pass/fail agenda records Ordinance 5189-26 (10.1) and Resolution 280-26 (10.2) continued to this meeting and item 8.4 (Resolutions 282-26 and 283-26\, Fern Street) pulled from consent and continued to December 21\, 2026: https://awormus.github.io/wpb/commission/2026-12-07/ Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which lists the City Commission meeting Monday\, December 21 at 5:00 PM\, City Hall\, 401 Clematis Street.
+DESCRIPTION:Agenda not published yet. Date\, time\, and location as listed on the City's City Commission Meeting 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026 End time 11:59 PM is the City's listed placeholder\, not an expected end. Agendas folder: https://www.wpb.org/Our-City/City-Clerk/Commission-CRA-Agendas/City-Commission-Agendas/City-Commission-Agendas-2026/2026-City-Commission-Agendas/December-2026 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas The event page was re-checked 2026-12-11 and still lists Monday\, December 21\, 2026\, 5:00 PM to 11:59 PM\, Commission Chambers\, 401 Clematis Street\; no agenda for that date is posted yet (the page links only the Dec 7 agendas; re-checked 2026-12-14 with the same result). The Dec 7 pass/fail agenda records Ordinance 5189-26 (10.1) and Resolution 280-26 (10.2) continued to this meeting and item 8.4 (Resolutions 282-26 and 283-26\, Fern Street) pulled from consent and continued to December 21\, 2026: https://awormus.github.io/wpb/commission/2026-12-07/ Also cited from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026)\, which lists the City Commission meeting Monday\, December 21 at 5:00 PM\, City Hall\, 401 Clematis Street. CANCELED. The City's event page for this date (retrieved 2026-12-18) is titled "Canceled City Commission Meeting December 21\, 2026" and shows "When (All dates canceled)" for Monday\, December 21\, 2026\, 5:00 PM\, Commission Chambers\, 401 Clematis Street\; Meetings & Agendas (retrieved 2026-12-18) lists it as "Canceled City Commission Meeting December 21\, 2026". The City site-wide alert "City Commission Meeting Canceled" (seen on the Dec 17 Road and Dock release\, retrieved 2026-12-18) says: "The Mayor and City Commission meeting scheduled for Monday\, December 21\, 2026\, has been canceled. The next scheduled Mayor and City Commissioners scheduled meeting is at 5 p.m.\, Monday\, January 4\, 2027." The City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter) says: "The City Commission meeting scheduled for Monday\, December 21\, 2026\, has been cancelled." Items that had been continued to this meeting (see above) have no published new date on the pages reviewed. The next meeting is a separate entry (Monday\, January 4\, 2027). Sources: https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-December-21-2026 \; https://www.wpb.org/Our-City/Meetings-Agendas \; https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock \; https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
 URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026
-SEQUENCE:2
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-30@awormus.github.io
@@ -249,16 +250,16 @@ SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-aloha-islanders-2026-12-17@awormus.github.io
-DTSTAMP:20261217T142800Z
+DTSTAMP:20261218T142600Z
 STATUS:CANCELLED
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:CANCELED: Aloha Islanders Tropical Holiday Spectacular at Clematis by Night — FREE
 LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise signature event. The Clematis by Night event page (retrieved 2026-12-01) lists Thursday\, December 17\, 2026\, 6:00-9:00 p.m.\, FREE\, at Centennial Square & Great Lawn\, 100 N. Clematis Street. Genre: Polynesian\, Dance Revue. Aloha Islanders Hawaiian Entertainment (established 1999) presents an authentic Polynesian show popular with guests of all ages. Earlier Holiday in Paradise event pages (retrieved 2026-11-24) listed the same date and 6-9:00 p.m. time and used the location phrases "NEW VENUE THIS YEAR: Performance to be held at Clematis by Night\," "NewDay USA Stage on the Waterfront Commons\," and (on the schedule subpage) "FREE on the Great Lawn." This calendar follows the Dec 1\, 2026 Clematis by Night event page for the current location wording (Centennial Square & Great Lawn) and keeps those earlier printed phrases here. The Nov 9\, 2026 news release also listed a tropical Santa and an annual conch-blowing contest\; those details are not restated on the 2026-11-24 or 2026-12-01 event pages and are kept here from that release. Source: Clematis by Night event page (retrieved 2026-12-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; Holiday in Paradise event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; schedule subpage (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; City news release (published 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; City email "Schedule of Events: December 2026" from WPB Community Events (communityevents@updates.wpb.org) (Dec 1\, 2026). More info: https://wpb.org/holiday (canonical hub: https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise). CANCELED. The Clematis by Night event page (retrieved 2026-12-17 about 9:25 AM ET) is titled "CANCELLED: Aloha Islanders Tropical Holiday Spectacular"\, shows "When (All dates canceled)"\, and carries the notice "WEATHER ALERT: ALOHA ISLANDERS PERFORMANCE CANCELLED Due to anticipated inclement weather\, the Aloha Islanders Tropical Holiday Spectacular at Clematis by Night on Thursday\, December 17\, has been canceled. Ferris will also be closed for the evening. Sandi's nightly music and light shows will continue as scheduled." The Clematis by Night page and the Schedule of Holiday Events (retrieved 2026-12-17) also list it as "CANCELLED". The City email "Update: 121626 Road and Dock" (City of West Palm Beach\, Dec 17\, 2026\, 8:01 AM ET) says: "Downtown traffic should be easier to navigate this week as there will be no Clematis by Night this Thursday or next week." "This Thursday" is Thursday\, December 17\, 2026\, so the email and the event page agree that there is no Clematis by Night performance that evening\; the email gives no reason\, while the event page cites anticipated inclement weather. The linked Road and Dock release https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock (retrieved 2026-12-17) does not mention Clematis by Night in its visible text\, though the sentence above appears in the page's description metadata. Source update: Clematis by Night event page (retrieved 2026-12-17): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026 \; City email "Update: 121626 Road and Dock" (City of West Palm Beach\, Dec 17\, 2026\, 8:01 AM ET).
+DESCRIPTION:Holiday in Paradise signature event. The Clematis by Night event page (retrieved 2026-12-01) lists Thursday\, December 17\, 2026\, 6:00-9:00 p.m.\, FREE\, at Centennial Square & Great Lawn\, 100 N. Clematis Street. Genre: Polynesian\, Dance Revue. Aloha Islanders Hawaiian Entertainment (established 1999) presents an authentic Polynesian show popular with guests of all ages. Earlier Holiday in Paradise event pages (retrieved 2026-11-24) listed the same date and 6-9:00 p.m. time and used the location phrases "NEW VENUE THIS YEAR: Performance to be held at Clematis by Night\," "NewDay USA Stage on the Waterfront Commons\," and (on the schedule subpage) "FREE on the Great Lawn." This calendar follows the Dec 1\, 2026 Clematis by Night event page for the current location wording (Centennial Square & Great Lawn) and keeps those earlier printed phrases here. The Nov 9\, 2026 news release also listed a tropical Santa and an annual conch-blowing contest\; those details are not restated on the 2026-11-24 or 2026-12-01 event pages and are kept here from that release. Source: Clematis by Night event page (retrieved 2026-12-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; Holiday in Paradise event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; schedule subpage (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026\; City news release (published 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; City email "Schedule of Events: December 2026" from WPB Community Events (communityevents@updates.wpb.org) (Dec 1\, 2026). More info: https://wpb.org/holiday (canonical hub: https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise). CANCELED. The Clematis by Night event page (retrieved 2026-12-17 about 9:25 AM ET) is titled "CANCELLED: Aloha Islanders Tropical Holiday Spectacular"\, shows "When (All dates canceled)"\, and carries the notice "WEATHER ALERT: ALOHA ISLANDERS PERFORMANCE CANCELLED Due to anticipated inclement weather\, the Aloha Islanders Tropical Holiday Spectacular at Clematis by Night on Thursday\, December 17\, has been canceled. Ferris will also be closed for the evening. Sandi's nightly music and light shows will continue as scheduled." The Clematis by Night page and the Schedule of Holiday Events (retrieved 2026-12-17) also list it as "CANCELLED". The City email "Update: 121626 Road and Dock" (City of West Palm Beach\, Dec 17\, 2026\, 8:01 AM ET) says: "Downtown traffic should be easier to navigate this week as there will be no Clematis by Night this Thursday or next week." "This Thursday" is Thursday\, December 17\, 2026\, so the email and the event page agree that there is no Clematis by Night performance that evening\; the email gives no reason\, while the event page cites anticipated inclement weather. The linked Road and Dock release https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock (retrieved 2026-12-17) does not mention Clematis by Night in its visible text\, though the sentence above appears in the page's description metadata. Source update: Clematis by Night event page (retrieved 2026-12-17): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026 \; City email "Update: 121626 Road and Dock" (City of West Palm Beach\, Dec 17\, 2026\, 8:01 AM ET). UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still shows the performance as CANCELLED. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists "CANCELLED: Aloha Islanders Tropical Holiday Spectacular". No change to status.
 URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Aloha-Islanders-Tropical-Holiday-Spectacular-12.17.2026
-SEQUENCE:3
+SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-cbn-no-concert-2026-12-24@awormus.github.io
@@ -274,27 +275,27 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-sandi-ice-cream-2026-12-27@awormus.github.io
-DTSTAMP:20261124T143000Z
+DTSTAMP:20261218T142600Z
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T220000
 SUMMARY:Sandi's Ice Cream Social — FREE to attend
 LOCATION:Lake Pavilion & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise signature event. The Sandi's Ice Cream Social event page (retrieved 2026-11-24) lists Sunday\, December 27\, 6-10:00 p.m.\, with "Ice Cream Served to 9 pm\," at Lake Pavilion & Great Lawn\, 100 N. Clematis Street. The page does not print a year next to December 27\; the event URL uses 12.27.2026\, and December 27\, 2026 is a Sunday. The page says the evening includes a Silent Disco\, bubble artists\, inflatables and games\, ice cream\, and Ferris wheel rides. Ice cream and Ferris wheel rides are available for purchase. Free to attend. This updates an earlier calendar time of 6:00-9:00 p.m. taken from the Nov 9\, 2026 news release\; the official event page is 6-10:00 p.m.\, with ice cream served to 9 p.m. The Nov 9 release located the silent disco in Centennial Square (free\, first-come first-served)\; the event page names the Silent Disco but does not restate Centennial Square. That earlier location wording is kept here from the release. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; Sandi's Ice Cream Social event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Ice-Cream-Social-12.27.2026. More info: https://wpb.org/holiday
+DESCRIPTION:Holiday in Paradise signature event. The Sandi's Ice Cream Social event page (retrieved 2026-11-24) lists Sunday\, December 27\, 6-10:00 p.m.\, with "Ice Cream Served to 9 pm\," at Lake Pavilion & Great Lawn\, 100 N. Clematis Street. The page does not print a year next to December 27\; the event URL uses 12.27.2026\, and December 27\, 2026 is a Sunday. The page says the evening includes a Silent Disco\, bubble artists\, inflatables and games\, ice cream\, and Ferris wheel rides. Ice cream and Ferris wheel rides are available for purchase. Free to attend. This updates an earlier calendar time of 6:00-9:00 p.m. taken from the Nov 9\, 2026 news release\; the official event page is 6-10:00 p.m.\, with ice cream served to 9 p.m. The Nov 9 release located the silent disco in Centennial Square (free\, first-come first-served)\; the event page names the Silent Disco but does not restate Centennial Square. That earlier location wording is kept here from the release. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; Sandi's Ice Cream Social event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Ice-Cream-Social-12.27.2026. More info: https://wpb.org/holiday UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists Sunday\, December 27\, 6-10:00 p.m.\, "Ice Cream Served to 9 pm\," Lake Pavilion & Great Lawn\, 100 N. Clematis Street\, with Silent Disco\, bubble artists\, inflatables and games\, and ice cream and Ferris wheel rides available for purchase. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists the same date\, 6-10 p.m. (ice cream served until 9 p.m.)\, and location. No difference found.
 URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Ice-Cream-Social-12.27.2026
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-nye-2026-12-31@awormus.github.io
-DTSTAMP:20261124T143000Z
+DTSTAMP:20261218T142600Z
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:Sandi's New Year's Eve with Ferris and Fireworks — FREE
 LOCATION:The Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise season finale. The official event page "Sandi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\, 100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energy South Florida party band (the page says the group features Grammy-winning musicians). Food and drinks available for purchase\; Ferris wheel rides available. As the clock strikes midnight\, fireworks will light up the sky with a 15-minute display over the Intracoastal Waterway\, presented by the Flagler Museum. The event page also has a "New Year's Eve Parking" heading that says "Details coming soon!" A Sandi's New Year's Eve module on the Schedule of Holiday Events page lists "FREE! Thursday\, December 31\, 8:00 p.m.-Midnight" for the same event. This calendar follows the dedicated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news release described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; the dedicated event page does not restate an 8 p.m. party start. Sandi music and light show hours on New Year's Eve are listed separately on the Music & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday
+DESCRIPTION:Holiday in Paradise season finale. The official event page "Sandi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\, 100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energy South Florida party band (the page says the group features Grammy-winning musicians). Food and drinks available for purchase\; Ferris wheel rides available. As the clock strikes midnight\, fireworks will light up the sky with a 15-minute display over the Intracoastal Waterway\, presented by the Flagler Museum. The event page also has a "New Year's Eve Parking" heading that says "Details coming soon!" A Sandi's New Year's Eve module on the Schedule of Holiday Events page lists "FREE! Thursday\, December 31\, 8:00 p.m.-Midnight" for the same event. This calendar follows the dedicated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news release described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; the dedicated event page does not restate an 8 p.m. party start. Sandi music and light show hours on New Year's Eve are listed separately on the Music & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, The Great Lawn\, 100 N. Clematis Street\, DJ Reflex with Wonderama\, and a 15-minute midnight fireworks display over the Intracoastal Waterway presented by the Flagler Museum\; "New Year's Eve Parking" still says "Details coming soon!" Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists FREE admission\, Thursday\, December 31\, 6 p.m.-midnight\, The Great Lawn\, 100 N. Clematis Street. No difference found.
 URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-pickleball-demo-2026-12-05@awormus.github.io
@@ -486,15 +487,15 @@ URL:https://mandel-fl.whofi.com/calendar?search_events=Search&keyword_search=&ta
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-winter-reading-program-2026-12-01@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20261218T142600Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270201
 SUMMARY:Winter Reading Challenge: Starry Nights & Reading Lights
 LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:Library
-DESCRIPTION:Winter Reading Challenge: Starry Nights & Reading Lights. The library's event page (retrieved 2026-12-11) now titles this "Winter Reading Challenge: Starry Nights & Reading Lights" and lists it as an all-day\, in-person program for All Ages from Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027: earn free books by reading this winter\, and log reading into the Beanstack app or website to be eligible for free books and prize drawings. Log reading at https://mandelpubliclibrary.beanstack.com/reader365 . Title note: the page title read "Winter Reading Program" when first retrieved on 2026-11-13 and 2026-11-27\; this entry now follows the current page title\, which matches the library emails. Audience note: an earlier library newsletter\, "It's National Native American Heritage Month" (Nov 12\, 2026)\, described the program as teens earning free books\; the event page and the later emails list All Ages. Cited from Mandel Public Library emails "Winter Programs starts now!" (Nov 26\, 2026) and "Make This Winter One to Remember!" (Dec 10\, 2026)\, and from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) (which lists the Winter Reading Challenge running through January 31\, 2027 at Mandel Public Library\, 411 Clematis Street\, with an all-ages reading log in Beanstack). Source: event page: https://mandel-fl.whofi.com/calendar/event/356219 .
+DESCRIPTION:Winter Reading Challenge: Starry Nights & Reading Lights. The library's event page (retrieved 2026-12-11) now titles this "Winter Reading Challenge: Starry Nights & Reading Lights" and lists it as an all-day\, in-person program for All Ages from Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027: earn free books by reading this winter\, and log reading into the Beanstack app or website to be eligible for free books and prize drawings. Log reading at https://mandelpubliclibrary.beanstack.com/reader365 . Title note: the page title read "Winter Reading Program" when first retrieved on 2026-11-13 and 2026-11-27\; this entry now follows the current page title\, which matches the library emails. Audience note: an earlier library newsletter\, "It's National Native American Heritage Month" (Nov 12\, 2026)\, described the program as teens earning free books\; the event page and the later emails list All Ages. Cited from Mandel Public Library emails "Winter Programs starts now!" (Nov 26\, 2026) and "Make This Winter One to Remember!" (Dec 10\, 2026)\, and from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) (which lists the Winter Reading Challenge running through January 31\, 2027 at Mandel Public Library\, 411 Clematis Street\, with an all-ages reading log in Beanstack). Source: event page: https://mandel-fl.whofi.com/calendar/event/356219 . UPDATE 2026-12-18: the library event page (retrieved 2026-12-18) still lists Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027\, All Day\, All Ages. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which says readers of all ages can join the Winter Reading Challenge\, "running from now through January 31." No difference found.
 URL:https://mandel-fl.whofi.com/calendar/event/356219
-SEQUENCE:2
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-upcycled-art-2026-12-01@awormus.github.io
@@ -1318,7 +1319,7 @@ URL:https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-for-the-love-of
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-saturday-market-2026-2027@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20261218T142600Z
 DTSTART;TZID=America/New_York:20261212T083000
 DTEND;TZID=America/New_York:20261212T133000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270522T235959Z
@@ -1326,8 +1327,9 @@ EXDATE;TZID=America/New_York:20270206T083000,20270320T083000
 SUMMARY:West Palm Beach GreenMarket (Saturdays)
 LOCATION:Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events
-DESCRIPTION:West Palm Beach GreenMarket\, every Saturday\, 8:30 a.m.-1:30 p.m.\, Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Free. Shop fresh produce\, baked goods\, coffee\, teas\, flowers\, and local finds from south Florida vendors\; live music\, Pop-Up Workshops\, and Chef Showcase competitions. The City's recurring event page (retrieved 2026-12-11) lists Saturdays from October 3\, 2026 through May 22\, 2027 at 8:30 AM to 1:30 PM and does not list February 6 or March 20\, 2027\, so those two Saturdays are excluded here. This entry starts at the next listed Saturday (December 12\, 2026) and repeats weekly through May 22\, 2027. Contact: West Palm Beach Community Events Division\, (561) 822-1515. Workshops\, road closures\, and special events at the GreenMarket have separate entries. City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) lists the GreenMarket Saturdays\, 8:30 AM-1:30 PM. Source: recurring event page: https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING \; GreenMarket page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket .
+DESCRIPTION:West Palm Beach GreenMarket\, every Saturday\, 8:30 a.m.-1:30 p.m.\, Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Free. Shop fresh produce\, baked goods\, coffee\, teas\, flowers\, and local finds from south Florida vendors\; live music\, Pop-Up Workshops\, and Chef Showcase competitions. The City's recurring event page (retrieved 2026-12-11) lists Saturdays from October 3\, 2026 through May 22\, 2027 at 8:30 AM to 1:30 PM and does not list February 6 or March 20\, 2027\, so those two Saturdays are excluded here. This entry starts at the next listed Saturday (December 12\, 2026) and repeats weekly through May 22\, 2027. Contact: West Palm Beach Community Events Division\, (561) 822-1515. Workshops\, road closures\, and special events at the GreenMarket have separate entries. City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) lists the GreenMarket Saturdays\, 8:30 AM-1:30 PM. Source: recurring event page: https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING \; GreenMarket page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket . UPDATE 2026-12-18: the recurring event page (retrieved 2026-12-18) still lists Saturdays 8:30 AM to 1:30 PM. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists "West Palm Beach GreenMarket | Saturdays | 8:30 a.m.-1:30 p.m." No difference found.
 URL:https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-g20-early-closure-2026-12-14@awormus.github.io
@@ -1341,24 +1343,26 @@ URL:https://www.wpb.org/News-Folder/News-2026/121026-Road-and-Dock
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-pr-gaines-park-ribbon-cutting-2026-12-19@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20261218T142600Z
 DTSTART;TZID=America/New_York:20261219T103000
 SUMMARY:Gaines Park Community Center & Jimmie "Doc" Horne Tennis Center Ribbon Cutting (rescheduled)
 LOCATION:Gaines Park\, 1515 and 1535 N. Australian Avenue\, West Palm Beach\, FL 33401
 CATEGORIES:City events,Parks
-DESCRIPTION:Ribbon cutting ceremony celebrating the reopening of the newly renovated Gaines Park Community Center and the new Jimmie "Doc" Horne Tennis Center. RESCHEDULED to Saturday\, December 19\, 2026 at 10:30 a.m. out of respect for the life and legacy of Ms. Edith Bush and to allow community members to attend her memorial service (City alert and event page\, retrieved 2026-12-11). The City event page lists Gaines Park\, 1535 N. Australian Avenue\, 33401\; the City flyer "Gaines Park Rescheduled Ribbon Cutting" (PDF\, retrieved 2026-12-11) lists "1515/1535 N AUSTRALIAN AVENUE" and says "We will have programs on the day." The email gave Tennis Center 1515 N Australian Ave and Community Center 1535 N Australian Ave\, with all-day activities (CPR\, baking\, senior fitness\, basketball\, pickleball\, soul line dancing)\; the page and flyer do not list those activities or hours\, so they come from the email only. No end time is published. Information: Parks and Recreation (561) 804-4900 (TTY 800-955-8771). The original date is not stated on the City pages. Source: event page: https://www.wpb.org/Events-Folder/2026/121926-Gaines-Park-Ribbon-Cutting \; flyer: https://www.wpb.org/files/assets/city/v/2/parks-amp-recreation/documents/gaines-park-rescheduled-ribbon-cutting.pdf \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026).
+DESCRIPTION:Ribbon cutting ceremony celebrating the reopening of the newly renovated Gaines Park Community Center and the new Jimmie "Doc" Horne Tennis Center. RESCHEDULED to Saturday\, December 19\, 2026 at 10:30 a.m. out of respect for the life and legacy of Ms. Edith Bush and to allow community members to attend her memorial service (City alert and event page\, retrieved 2026-12-11). The City event page lists Gaines Park\, 1535 N. Australian Avenue\, 33401\; the City flyer "Gaines Park Rescheduled Ribbon Cutting" (PDF\, retrieved 2026-12-11) lists "1515/1535 N AUSTRALIAN AVENUE" and says "We will have programs on the day." The email gave Tennis Center 1515 N Australian Ave and Community Center 1535 N Australian Ave\, with all-day activities (CPR\, baking\, senior fitness\, basketball\, pickleball\, soul line dancing)\; the page and flyer do not list those activities or hours\, so they come from the email only. No end time is published. Information: Parks and Recreation (561) 804-4900 (TTY 800-955-8771). The original date is not stated on the City pages. Source: event page: https://www.wpb.org/Events-Folder/2026/121926-Gaines-Park-Ribbon-Cutting \; flyer: https://www.wpb.org/files/assets/city/v/2/parks-amp-recreation/documents/gaines-park-rescheduled-ribbon-cutting.pdf \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026). UPDATE 2026-12-18: the City event page (retrieved 2026-12-18) still lists Saturday\, December 19\, 2026\, 10:30 AM\, Gaines Park\, 1535 N. Australian Avenue\, 33401. The City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter\, retrieved 2026-12-18) lists Saturday\, December 19\, 2026\, 10:30 a.m.\, Tennis Center: 1515 N Australian Avenue and Community Center: 1535 N Australian Avenue\, and lists activities and programs throughout the day: a First Aid/CPR class\, Nikki Sweets Baking class\, Senior Fitness class\, and instructional Basketball\, Pickleball\, and Soul Line Dancing classes. Those activity names now come from the City's public newsletter page as well as the earlier email\; the event page and flyer still do not list them\, and no activity hours are published. Date\, time\, and location are unchanged.
 URL:https://www.wpb.org/Events-Folder/2026/121926-Gaines-Park-Ribbon-Cutting
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-pr-spring-break-camp-registration-2027-01-04@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20261218T142600Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Spring Break Camp registration opens (camp March 22-26\, 2027)
 LOCATION:City community centers\, West Palm Beach\, FL
 CATEGORIES:City events,Parks,Kids
-DESCRIPTION:Registration opens Monday\, January 4\, 2027 for the City's themed Spring Break Camp (camp runs March 22-26\, 2027) at City community centers\; space is limited. No registration time is published\, so this is an all-day entry. SOURCE LIMIT: this comes only from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026). The City's Out of School and Camp Programs page (retrieved 2026-12-11) does not list Spring Break Camp yet (it lists Winter Wonderland Camp\, F.O.O.S.A.\, Power Hour\, and T.G.N.S. days\, including a T.G.N.S. day on January 4\, 2027)\, so camp ages\, sites\, and fees are not confirmed. Program registration help from that page: Parks and Recreation Administrative Office (561) 804-4900 (TTY 800-955-8771). Source: https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs (checked 2026-12-11).
+DESCRIPTION:Registration opens Monday\, January 4\, 2027 for the City's themed Spring Break Camp (camp runs March 22-26\, 2027) at City community centers\; space is limited. No registration time is published\, so this is an all-day entry. SOURCE LIMIT: this comes only from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026). The City's Out of School and Camp Programs page (retrieved 2026-12-11) does not list Spring Break Camp yet (it lists Winter Wonderland Camp\, F.O.O.S.A.\, Power Hour\, and T.G.N.S. days\, including a T.G.N.S. day on January 4\, 2027)\, so camp ages\, sites\, and fees are not confirmed. Program registration help from that page: Parks and Recreation Administrative Office (561) 804-4900 (TTY 800-955-8771). Source: https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs (checked 2026-12-11). UPDATE 2026-12-18: the City's Out of School and Camp Programs page (retrieved 2026-12-18\, both the Departments and Residents URLs) still does not list Spring Break Camp. The City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter\, retrieved 2026-12-18) confirms registration opens January 4\, 2027\, camp March 22-26\, 2027\, space limited\, and adds locations and rates: South Olive (K-5) and Gaines Park Community Center (K-8)\, $87 resident / $144 non-resident full session\; Phipps Skate Park (K-8)\, $60 resident / $75 non-resident full session or $14 resident / $17 non-resident per day\; Coleman Park Community Center (6-12)\, $87 resident / $144 non-resident full session. It says to register online or at any City community center\, and that an active annual registration pass is required to register online. Those details come from the City newsletter page\, not the camp programs page. The camp week itself is a separate entry.
 URL:https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-steam-explorers-homeschool-2026-12-11@awormus.github.io
@@ -1510,5 +1514,169 @@ LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West P
 CATEGORIES:Boards
 DESCRIPTION:Library Advisory Board meeting\, Tuesday Jan 19\, 2027\, 12:00-1:00 p.m.\, per the City event page (retrieved 2026-12-14): https://www.wpb.org/Events-Folder/2027/Library-Advisory-Board-Meeting-2027 Agenda not published yet; check the City page: https://www.wpb.org/Our-City/Meetings-Agendas
 URL:https://www.wpb.org/Events-Folder/2027/Library-Advisory-Board-Meeting-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-evt-state-of-city-breakfast-2027-01-28@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270128T070000
+DTEND;TZID=America/New_York:20270128T090000
+SUMMARY:2027 State of the City Breakfast (Chamber of Commerce of the Palm Beaches)
+LOCATION:Palm Beach County Convention Center\, West Palm Beach\, FL
+CATEGORIES:City events
+DESCRIPTION:2027 State of the City Breakfast\, presented by the Chamber of Commerce of the Palm Beaches. Thursday\, January 28\, 2027\, 7:00-9:00 a.m.\, Palm Beach County Convention Center. The City newsletter page (retrieved 2026-12-18) says Mayor Keith A. James delivers his final State of the City address\, celebrating eight years of progress\, and that admission prices and more information are on the event page at palmbeaches.org. The Chamber event page linked from the newsletter and the email (retrieved 2026-12-18) returned HTTP 403 (a bot-check page)\, so the date\, time\, and location are verified only on the City newsletter page. No street address for the convention center is published in the newsletter. Source: City newsletter page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-pr-spring-break-camp-2027-03-22@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:Spring Break Camp (March 22-26\, 2027)
+LOCATION:South Olive\, Gaines Park Community Center\, Phipps Skate Park\, and Coleman Park Community Center\, West Palm Beach\, FL
+CATEGORIES:City events,Parks,Kids
+DESCRIPTION:Spring Break Camp\, Monday\, March 22 through Friday\, March 26\, 2027\, with themed activities\, projects\, and field trips. No daily hours are published\, so this is an all-day multi-day entry. The City newsletter page (retrieved 2026-12-18) lists locations and rates: South Olive (K-5) and Gaines Park Community Center (K-8)\, $87 resident / $144 non-resident full session\; Phipps Skate Park (K-8)\, $60 resident / $75 non-resident full session or $14 resident / $17 non-resident per day\; Coleman Park Community Center (6-12)\, $87 resident / $144 non-resident full session. Registration opens January 4\, 2027 (see the separate registration entry)\; space is limited\; register online or at any City community center\; an active annual registration pass is required to register online. The City's Out of School and Camp Programs page (retrieved 2026-12-18) does not list Spring Break Camp yet\, so these details come from the City newsletter page. Information: (561) 804-4900 (TTY 800-955-8771). Source: https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; camp page checked: https://www.wpb.org/Departments/Parks-Recreation/Out-of-School-and-Camp-Programs \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cc-meeting-2027-01-04@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270104T170000
+SUMMARY:City Commission Meeting — Agenda not published yet
+LOCATION:City Hall\, Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Commission
+DESCRIPTION:City Commission meeting\, Monday\, January 4\, 2027\, 5:00 p.m.\, City Hall\, 401 Clematis Street. No end time is published. The City site-wide alert "City Commission Meeting Canceled" (seen on the Dec 17 Road and Dock release\, retrieved 2026-12-18) says the December 21 meeting has been canceled and "The next scheduled Mayor and City Commissioners scheduled meeting is at 5 p.m.\, Monday\, January 4\, 2027." The City newsletter page (retrieved 2026-12-18) says the next City Commission meeting will take place on Monday\, January 4\, 2027\, at 5 p.m. at City Hall\, 401 Clematis Street. Meetings & Agendas (retrieved 2026-12-18) does not yet list a January 4\, 2027 City Commission meeting\, and no agenda is posted. Location wording: City Hall / Commission Chambers\, 401 Clematis Street. Source: https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock \; https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-kayak-cruise-2027-01-02@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T113000
+SUMMARY:Kayak Cruise
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Paddle your kayak through the shallow waters of the Everglades as you learn about the history and ecology of Grassy Waters on this guided tour. Saturday\, January 2\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 15 and over in a solo kayak\, 12 years and over in a tandem (with a participating adult). Cost: $10 per person. Check in at the Nature Center 30 min prior to program start time. Come prepared: Wear closed-toed shoes that can get wet and muddy. Bring a refillable water bottle\, hat\, and sun protection. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-1227
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-1227
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-kayak-cruise-2027-01-10@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T113000
+SUMMARY:Kayak Cruise
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Paddle your kayak through the shallow waters of the Everglades as you learn about the history and ecology of Grassy Waters on this guided tour. Sunday\, January 10\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 15 and over in a solo kayak\, 12 years and over in a tandem (with a participating adult). Cost: $10 per person. Check in at the Nature Center 30 min prior to program start time. Come prepared: Wear closed-toed shoes that can get wet and muddy. Bring a refillable water bottle\, hat\, and sun protection. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-11027
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-11027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-kayak-cruise-2027-01-23@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T113000
+SUMMARY:Kayak Cruise
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Paddle your kayak through the shallow waters of the Everglades as you learn about the history and ecology of Grassy Waters on this guided tour. Saturday\, January 23\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 15 and over in a solo kayak\, 12 years and over in a tandem (with a participating adult). Cost: $10 per person. Check in at the Nature Center 30 min prior to program start time. Come prepared: Wear closed-toed shoes that can get wet and muddy. Bring a refillable water bottle\, hat\, and sun protection. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-12327
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Kayak-Cruise-12327
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-critter-craft-scales-and-tales-2027-01-03@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T113000
+SUMMARY:Critter & Craft: Scales and Tales
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Join us for a fun\, family-friendly afternoon inside the Nature Center to meet Citrus the Everglades Rat Snake and his other scaly friends. Participate in several snake-tacular activities and crafts to learn about these amazing animals. This program is designed for kids. Sunday\, January 3\, 2027\, 10:00 a.m.-11:30 a.m. Ages: All ages (with participating adult). Cost: FREE\, but space limited. Reservations required. Come prepared: This will be an indoor program. NOTE: the program page's text line prints "Time: 10:00pm - 11:30am"\, but the page's scheduled time (Next date and When) is 10:00 AM to 11:30 AM\, so this entry uses 10:00 a.m. and treats the "pm" as a typo. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Critter-Craft-Scales-and-Tales-1327
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Critter-Craft-Scales-and-Tales-1327
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-sunset-canoe-2027-01-09@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270109T160000
+DTEND;TZID=America/New_York:20270109T180000
+SUMMARY:Sunset Canoe
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Great photographic opportunities abound as you enjoy this late afternoon canoe tour. Watch as birds fly in to roost as the sun sets over the marsh. Be sure to sign up with a partner\, canoes require two paddlers. Saturday\, January 9\, 2027\, 4:00 p.m.-6:00 p.m. Ages: 15 and over (with participating adult). Cost: $15 per person. Check in at the Nature Center 30 min prior to program start time. Come prepared: Wear closed-toe shoes and clothes that can get wet and muddy. Bring a water bottle\, hat\, and sun protection. Binoculars and bug repellent also suggested. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Sunset-Canoe-1927
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Sunset-Canoe-1927
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-sunset-canoe-2027-01-24@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270124T160000
+DTEND;TZID=America/New_York:20270124T180000
+SUMMARY:Sunset Canoe
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Great photographic opportunities abound as you enjoy this late afternoon canoe tour. Watch as birds fly in to roost as the sun sets over the marsh. Be sure to sign up with a partner\, canoes require two paddlers. Sunday\, January 24\, 2027\, 4:00 p.m.-6:00 p.m. Ages: 15 and over (with participating adult). Cost: $15 per person. Check in at the Nature Center 30 min prior to program start time. Come prepared: Wear closed-toe shoes and clothes that can get wet and muddy. Bring a water bottle\, hat\, and sun protection. Binoculars and bug repellent also suggested. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Sunset-Canoe-12427
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Sunset-Canoe-12427
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-swamp-tromp-2027-01-16@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T113000
+SUMMARY:Swamp Tromp
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Take a walk on the wild side during this hike through the cypress swamp. Be prepared to get wet and muddy! This hike is on a rugged trail that requires stepping over and ducking under vegetation and other obstacles. Expect knee-deep water levels. Saturday\, January 16\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 8 and over (with participating adult). Cost: $10/adult\, $5/child. Check in 15 mins before program start time at the Nature Center. Come prepared: Wear closed-toe shoes that can get wet and muddy. Shoes should fit tightly enough not to be pulled off by the mud (water shoes or old sneakers are best). Bring a water bottle\, hat\, sunscreen\, towel\, and change of clothes. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Swamp-Tromp-11627
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Swamp-Tromp-11627
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-critter-craft-bugs-and-books-2027-01-17@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270117T100000
+DTEND;TZID=America/New_York:20270117T113000
+SUMMARY:Critter & Craft: Bugs & Books
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Come explore the amazing survival skills of bugs through hands-on discovery and make your very own critters to take home. Sunday\, January 17\, 2027\, 10:00 a.m.-11:30 a.m. Ages: All ages (with participating adult). Cost: FREE\, but space limited. Reservations required. Check in 15 mins before program start time at the Nature Center. Come prepared: This will be an indoor program. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Critter-Craft-Bugs-11727
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Critter-Craft-Bugs-11727
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-full-moon-canoe-2027-01-22@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270122T163000
+DTEND;TZID=America/New_York:20270122T190000
+SUMMARY:Full Moon Canoe
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:See the subtle changes that occur as Grassy Waters settles into night. Enjoy sunset over the marsh\, and then paddle under the glow of a full moon. Not for beginners - be sure to try one of our shorter daytime paddles first. Be sure to sign up with a partner\, canoes require two paddlers. Friday\, January 22\, 2027\, 4:30 p.m.-7:00 p.m. Ages: 15 and over (with at least one participating adult). Cost: $20 per person. Check in at the Nature Center 30 min prior to program start time. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Full-Moon-Canoe-12227
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Full-Moon-Canoe-12227
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-canoe-cruise-2027-01-30@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270130T100000
+DTEND;TZID=America/New_York:20270130T113000
+SUMMARY:Canoe Cruise
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Paddle your canoe through the shallow waters of the Everglades as you learn about the history and ecology of Grassy Waters on this guided tour. Be sure to sign up with a partner\, canoes require two paddlers. Saturday\, January 30\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 6-11 require two participating adults. Cost: $10 per adult\, $5 per child. Check in at the Nature Center 30 min prior to program start time. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Canoe-Cruise-13027
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Canoe-Cruise-13027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-marsh-critters-2027-01-31@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270131T100000
+DTEND;TZID=America/New_York:20270131T113000
+SUMMARY:Marsh Critters
+LOCATION:Grassy Waters Preserve Nature Center\, 8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:The marsh comes alive in the palm of your hand as we discover the amazing aquatic insects and other small wonders that call the wetlands home. You'll be knee deep in the marsh during this dipnetting adventure for the whole family! Sunday\, January 31\, 2027\, 10:00 a.m.-11:30 a.m. Ages: 5 and over (with participating adult)\; intended for children with a participating parent/guardian. Cost: $10/child (accompanying adults free). Check in at the Nature Center 15 min prior to program start time. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Marsh-Critters-13127
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Marsh-Critters-13127
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-gwp-wetland-watercolor-2027-01-31@awormus.github.io
+DTSTAMP:20261218T142600Z
+DTSTART;TZID=America/New_York:20270131T140000
+DTEND;TZID=America/New_York:20270131T160000
+SUMMARY:Homemade Holidays Series: Wetland Watercolor Workshop
+LOCATION:8264 Northlake Blvd\, West Palm Beach\, FL 33412
+CATEGORIES:City events
+DESCRIPTION:Join local artist\, Katherine Hoffman\, for a hands-on painting workshop exploring watercolor techniques. Participants will create a vibrant painting inspired by Florida botanicals. Beginners welcome - all skill levels encouraged! Sunday\, January 31\, 2027\, 2:00 p.m.-4:00 p.m. Ages: 15 years and up (with participating adult). Cost: $25+tax (covers all supplies). Check in 30 mins before program start time at Nature Center. Indoor program\; all supplies provided. Sponsored by the Grassy Waters Conservancy. NOTE: the page still titles this January workshop "Homemade Holidays Series"\, and the artist is printed "Hoffman" (the December 6 workshop page printed "Hofmann"). This entry keeps the page's wording. Reservations required\; please call the Nature Center to reserve a spot: 561-804-4985. Source: City email "Grassy Waters January Calendar" (Dec 17\, 2026)\; Public Program Calendar (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar\; program page (retrieved 2026-12-18): https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Wetland-Watercolor-Workshop-13127
+URL:https://www.wpb.org/Departments/Grassy-Waters-Preserve/Public-Program-Calendar/Wetland-Watercolor-Workshop-13127
 END:VEVENT
 END:VCALENDAR
