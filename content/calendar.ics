@@ -1689,4 +1689,88 @@ CATEGORIES:Boards
 DESCRIPTION:Monthly Planning Board Meeting\, Tuesday Jan 19\, 2027\, 6:00 p.m. (no end time listed)\, City Hall\, City Commission Chambers\, 401 Clematis Street\, per the City's Planning Board event page (retrieved 2026-12-21): https://www.wpb.org/Events-Folder/2027/PB . Also listed on Meetings & Agendas (retrieved 2026-12-21): https://www.wpb.org/Our-City/Meetings-Agendas . Agenda not published yet\; the event page links no agenda or packet. Earlier\, the Dec 15\, 2026 Planning Board final packet said the South Flagler Overlay Code Revision Case 26-06 was "Continued to the January 20th\, 2026 meeting" (as printed).
 URL:https://www.wpb.org/Events-Folder/2027/PB
 END:VEVENT
+BEGIN:VEVENT
+UID:wpb-plans-plats-2027-01-14@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;TZID=America/New_York:20270114T130000
+SUMMARY:Plans & Plats Review Committee — Agenda available
+LOCATION:City Hall\, 2nd Floor Open Planning Area\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Plans & Plats Review Committee meeting\, Thursday\, January 14\, 2027\, 1:00 p.m. No end time is published on the City event page\, the Meetings & Agendas listing\, or the agenda. The official event page and Meetings & Agendas (retrieved 2026-12-22) list the location as City Hall\, 2nd Floor Open Planning Area\, 401 Clematis Street\, 33401. The posted agenda PDF (retrieved 2026-12-22) prints "City Hall | Planning Division Open Area – 2nd Floor\, 401 Clematis Street | West Palm Beach\, FL 33401." The City email "Plans and Plats Review Committee | January 14th Agenda" from Development Services (Dec 21\, 2026) listed "City Hall\, 2nd floor Planning and Zoning\, 401 Clematis Street." This calendar follows the event page wording and notes the PDF and email variants. A PPRC / pre-app agenda is posted: https://www.wpb.org/files/assets/city/v/1/development-services/documents/plans-amp-plats-review-committee/2027-pprc-agendas/pprc-pre-app-agenda-january-14th-2027.pdf The agenda states that PPRC members attend in person\; members of the public may attend in person or via Zoom to view/listen only (the Zoom link is on the agenda PDF). Applicants are asked to arrive 15 minutes early and wait in the mayor's lobby area until called. The event page lists later 2027 dates (January 28\, February 11\, and onward) that are not added here. Source: City event page (retrieved 2026-12-22): https://www.wpb.org/Events-Folder/2027/PPRC\; Meetings & Agendas (retrieved 2026-12-22): https://www.wpb.org/Our-City/Meetings-Agendas\; City email "Plans and Plats Review Committee | January 14th Agenda" from Development Services (Dec 21\, 2026).
+URL:https://www.wpb.org/Events-Folder/2027/PPRC
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-christmas-closures-2026-12-24@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+CATEGORIES:City services
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Thursday\, December 24\, 2026. Christmas Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, December 28\; the Mandel Public Library closes at the regular time\, 8:30 p.m.\, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, December 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. No early closure on December 24 is listed for City Hall. The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-christmas-closures-2026-12-25@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+CATEGORIES:City services
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Friday\, December 25\, 2026. Christmas Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, December 28\; the Mandel Public Library closes at the regular time\, 8:30 p.m.\, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, December 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. No early closure on December 24 is listed for City Hall. Christmas Day trash collection is a separate entry. The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-library-closure-2026-12-26@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mandel Public Library closed (Saturday after Christmas)
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City services,Library
+DESCRIPTION:The Mandel Public Library also will be closed on Saturday\, December 26\, 2026\, per the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22). City Hall is not listed as closed that day\, and the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The library reopens at 1 p.m. on Sunday\, December 27. All-day closure entry. The City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) listed the same Saturday\, December 26 library closure. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-new-years-closures-2027-01-01@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+CATEGORIES:City services
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Friday\, January 1\, 2027. New Year's Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, January 4\; the Mandel Public Library closes early at 5 p.m. on Thursday\, December 31\, and reopens at 9:30 a.m. on Saturday\, January 2\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, January 2. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. New Year's Day trash collection is a separate entry. The City's Meetings & Agendas page (retrieved 2026-12-22) lists "New Year's Day\, City Hall\, Mandel Public Library and all non-essential City services closed. No trash collections today." The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-christmas-trash-2026-12-25@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day Trash Collection Schedule
+CATEGORIES:City services
+DESCRIPTION:Christmas Day Trash Collection\, Friday\, December 25\, 2026: Residential: No service. Collection will resume on your next scheduled service day. Recycling: No service. Collection will resume on your next scheduled service day. Bulk/Yard Waste: Service will be delayed by one day through the remainder of the week. Commercial: Service will be delayed by one day through the remainder of the week. This schedule is in the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22)\; the City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) did not mention trash collection. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-svc-new-years-trash-2027-01-01@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day Trash Collection Schedule
+CATEGORIES:City services
+DESCRIPTION:New Year's Day Trash Collection\, Friday\, January 1\, 2027: Residential: No service. Collection will resume on your next scheduled service day. Recycling: On schedule. Bulk/Yard Waste: Service will be delayed by one day through the remainder of the week. Commercial: Service will be delayed by one day through the remainder of the week. This schedule is in the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22)\; the City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) did not mention trash collection. The City's Meetings & Agendas page lists "No trash collections today" for New Year's Day. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-early-close-2026-12-31@awormus.github.io
+DTSTAMP:20261222T142600Z
+DTSTART;TZID=America/New_York:20261231T170000
+SUMMARY:Mandel Public Library closes early at 5 p.m.
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,City services
+DESCRIPTION:The Mandel Public Library closes early at 5 p.m. on Thursday\, December 31\, 2026\, per the New Year's Holiday Operating Schedule in the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22). No opening time for December 31 is listed\, so this entry marks the 5 p.m. early close only. The library is closed Friday\, January 1\, 2027\, and reopens at 9:30 a.m. on Saturday\, January 2. The City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) did not mention this early closure. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
 END:VCALENDAR
