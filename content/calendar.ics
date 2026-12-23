@@ -275,27 +275,120 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-sandi-ice-cream-2026-12-27@awormus.github.io
-DTSTAMP:20261218T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T220000
 SUMMARY:Sandi's Ice Cream Social — FREE to attend
-LOCATION:Lake Pavilion & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
+LOCATION:Lake Pavilion & Great Lawn\, 100 N. Clematis Street\, West Palm B
+ each\, FL
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise signature event. The Sandi's Ice Cream Social event page (retrieved 2026-11-24) lists Sunday\, December 27\, 6-10:00 p.m.\, with "Ice Cream Served to 9 pm\," at Lake Pavilion & Great Lawn\, 100 N. Clematis Street. The page does not print a year next to December 27\; the event URL uses 12.27.2026\, and December 27\, 2026 is a Sunday. The page says the evening includes a Silent Disco\, bubble artists\, inflatables and games\, ice cream\, and Ferris wheel rides. Ice cream and Ferris wheel rides are available for purchase. Free to attend. This updates an earlier calendar time of 6:00-9:00 p.m. taken from the Nov 9\, 2026 news release\; the official event page is 6-10:00 p.m.\, with ice cream served to 9 p.m. The Nov 9 release located the silent disco in Centennial Square (free\, first-come first-served)\; the event page names the Silent Disco but does not restate Centennial Square. That earlier location wording is kept here from the release. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; Sandi's Ice Cream Social event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Ice-Cream-Social-12.27.2026. More info: https://wpb.org/holiday UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists Sunday\, December 27\, 6-10:00 p.m.\, "Ice Cream Served to 9 pm\," Lake Pavilion & Great Lawn\, 100 N. Clematis Street\, with Silent Disco\, bubble artists\, inflatables and games\, and ice cream and Ferris wheel rides available for purchase. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists the same date\, 6-10 p.m. (ice cream served until 9 p.m.)\, and location. No difference found.
-URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Ice-Cream-Social-12.27.2026
-SEQUENCE:2
+DESCRIPTION:Holiday in Paradise signature event. The Sandi's Ice Cream Soc
+ ial event page (retrieved 2026-11-24) lists Sunday\, December 27\, 6-10:0
+ 0 p.m.\, with "Ice Cream Served to 9 pm\," at Lake Pavilion & Great Lawn\
+ , 100 N. Clematis Street. The page does not print a year next to December
+  27\; the event URL uses 12.27.2026\, and December 27\, 2026 is a Sunday.
+  The page says the evening includes a Silent Disco\, bubble artists\, inf
+ latables and games\, ice cream\, and Ferris wheel rides. Ice cream and Fe
+ rris wheel rides are available for purchase. Free to attend. This updates
+  an earlier calendar time of 6:00-9:00 p.m. taken from the Nov 9\, 2026 n
+ ews release\; the official event page is 6-10:00 p.m.\, with ice cream se
+ rved to 9 p.m. The Nov 9 release located the silent disco in Centennial S
+ quare (free\, first-come first-served)\; the event page names the Silent 
+ Disco but does not restate Centennial Square. That earlier location wordi
+ ng is kept here from the release. Source: City news release "City Kicks O
+ ff the Holiday Season with Holiday in Paradise" (published 2026-11-09\, r
+ etrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-Hi
+ P-kickoff\; Sandi's Ice Cream Social event page (retrieved 2026-11-24): h
+ ttps://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/
+ Sandis-Ice-Cream-Social-12.27.2026. More info: https://wpb.org/holiday UP
+ DATE 2026-12-18: the event page (retrieved 2026-12-18) still lists Sunday
+ \, December 27\, 6-10:00 p.m.\, "Ice Cream Served to 9 pm\," Lake Pavilio
+ n & Great Lawn\, 100 N. Clematis Street\, with Silent Disco\, bubble arti
+ sts\, inflatables and games\, and ice cream and Ferris wheel rides availa
+ ble for purchase. Also cited from the City email "News & Events in the Ci
+ ty of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (publ
+ ic page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-N
+ ewsletter)\, which lists the same date\, 6-10 p.m. (ice cream served unti
+ l 9 p.m.)\, and location. No difference found. UPDATE 2026-12-23: the eve
+ nt page (retrieved 2026-12-23) still lists Sunday\, December 27\, 6-10:00
+  p.m.\, "Ice Cream Served to 9 pm\," Lake Pavilion & Great Lawn\, 100 N. 
+ Clematis Street. The Mayor's Insider Newsletter for Tuesday\, December 22
+ \, 2026 (published 2026-12-22\, retrieved 2026-12-23): https://www.wpb.or
+ g/News-Folder/News-2026/122226-Mayors-Insider-Newsletter lists the same d
+ ate\, 6–10 p.m. (ice cream served until 9 p.m.)\, and location. No chan
+ ge. Also cited from the City email "News & Events in the City of West Pal
+ m Beach" (Mayor's Insider newsletter\, Dec 22\, 2026).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Parad
+ ise/Sandis-Ice-Cream-Social-12.27.2026
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-nye-2026-12-31@awormus.github.io
-DTSTAMP:20261218T142600Z
-DTSTART;TZID=America/New_York:20261231T180000
+DTSTAMP:20261223T142700Z
+DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:Sandi's New Year's Eve with Ferris and Fireworks — FREE
 LOCATION:The Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise season finale. The official event page "Sandi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\, 100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energy South Florida party band (the page says the group features Grammy-winning musicians). Food and drinks available for purchase\; Ferris wheel rides available. As the clock strikes midnight\, fireworks will light up the sky with a 15-minute display over the Intracoastal Waterway\, presented by the Flagler Museum. The event page also has a "New Year's Eve Parking" heading that says "Details coming soon!" A Sandi's New Year's Eve module on the Schedule of Holiday Events page lists "FREE! Thursday\, December 31\, 8:00 p.m.-Midnight" for the same event. This calendar follows the dedicated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news release described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; the dedicated event page does not restate an 8 p.m. party start. Sandi music and light show hours on New Year's Eve are listed separately on the Music & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, The Great Lawn\, 100 N. Clematis Street\, DJ Reflex with Wonderama\, and a 15-minute midnight fireworks display over the Intracoastal Waterway presented by the Flagler Museum\; "New Year's Eve Parking" still says "Details coming soon!" Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists FREE admission\, Thursday\, December 31\, 6 p.m.-midnight\, The Great Lawn\, 100 N. Clematis Street. No difference found.
-URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks
-SEQUENCE:2
+DESCRIPTION:Holiday in Paradise season finale. The official event page "Sa
+ ndi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) list
+ s FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\,
+  100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energ
+ y South Florida party band (the page says the group features Grammy-winni
+ ng musicians). Food and drinks available for purchase\; Ferris wheel ride
+ s available. As the clock strikes midnight\, fireworks will light up the 
+ sky with a 15-minute display over the Intracoastal Waterway\, presented b
+ y the Flagler Museum. The event page also has a "New Year's Eve Parking" 
+ heading that says "Details coming soon!" A Sandi's New Year's Eve module 
+ on the Schedule of Holiday Events page lists "FREE! Thursday\, December 3
+ 1\, 8:00 p.m.-Midnight" for the same event. This calendar follows the ded
+ icated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news rele
+ ase described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; t
+ he dedicated event page does not restate an 8 p.m. party start. Sandi mus
+ ic and light show hours on New Year's Eve are listed separately on the Mu
+ sic & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for 
+ those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on 
+ December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks
+  Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\,
+  retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-
+ HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Resi
+ dents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-
+ Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 202
+ 6-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-i
+ n-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday
+  UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists FRE
+ E! Thursday\, December 31\, 6:00 p.m.-Midnight\, The Great Lawn\, 100 N. 
+ Clematis Street\, DJ Reflex with Wonderama\, and a 15-minute midnight fir
+ eworks display over the Intracoastal Waterway presented by the Flagler Mu
+ seum\; "New Year's Eve Parking" still says "Details coming soon!" Also ci
+ ted from the City email "News & Events in the City of West Palm Beach" (M
+ ayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.o
+ rg/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists 
+ FREE admission\, Thursday\, December 31\, 6 p.m.-midnight\, The Great Law
+ n\, 100 N. Clematis Street. No difference found. UPDATE 2026-12-23: TIME 
+ CHANGED. The dedicated event page "Sandi's New Year's Eve with Ferris & F
+ ireworks" (retrieved 2026-12-23) now lists "FREE! Thursday\, December 31\
+ , 8:00 p.m.-Midnight" at The Great Lawn\, 100 N. Clematis Street\, with t
+ he same DJ Reflex and Wonderama program and the 15-minute midnight firewo
+ rks display presented by the Flagler Museum\; "New Year's Eve Parking" st
+ ill says "Details coming soon!" The Schedule of Holiday Events page (retr
+ ieved 2026-12-23) also lists the event as 8:00 p.m.-Midnight. The Mayor's
+  Insider Newsletter for Tuesday\, December 22\, 2026 (published 2026-12-2
+ 2\, retrieved 2026-12-23): https://www.wpb.org/News-Folder/News-2026/1222
+ 26-Mayors-Insider-Newsletter lists FREE admission\, Thursday\, December 3
+ 1\, 8 p.m. – midnight\, The Great Lawn\, 100 N. Clematis Street. The De
+ c 17 newsletter and the event page as retrieved on 2026-11-24 and 2026-12
+ -18 listed 6:00 p.m.-Midnight\, which this calendar followed until now. T
+ his calendar now follows the public event page's 8:00 p.m.-Midnight windo
+ w\; DTSTART changed from 6:00 p.m. to 8:00 p.m. Related Dec 31 hours are 
+ unchanged: the Ferris Wheel page lists 6:00 p.m.-Midnight on December 31\
+ , and the Sandi's Music & Light Shows page lists special New Year's Eve h
+ ours 8:00 p.m.-Midnight. Also cited from the City email "News & Events in
+  the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026
+ ).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Parad
+ ise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-pickleball-demo-2026-12-05@awormus.github.io
@@ -1033,14 +1126,40 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-holiday-parking-2026-12-03@awormus.github.io
-DTSTAMP:20261204T142200Z
+DTSTAMP:20261223T142700Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270104
-SUMMARY:Free on-street holiday parking (Datura and Evernia streets west of Sapodilla Avenue)
-LOCATION:Datura and Evernia streets west of Sapodilla Avenue\, West Palm Beach\, FL
+SUMMARY:Free on-street holiday parking (Datura and Evernia streets west of
+  Sapodilla Avenue)
+LOCATION:Datura and Evernia streets west of Sapodilla Avenue\, West Palm B
+ each\, FL
 CATEGORIES:City services
-DESCRIPTION:From December 3 through January 3\, enjoy FREE on-street parking along Datura and Evernia streets\, west of Sapodilla Avenue\, as stated in the Mayor's Insider Newsletter for Thursday\, December 3\, 2026 (published 2026-12-03\, retrieved 2026-12-04). The newsletter also says to hop aboard West Palm Move to get to your destination (https://www.wpbmove.com/). This is a multi-day all-day notice (December 3\, 2026 through January 3\, 2027\; DTEND January 4\, 2027). No hours of day are published\, and none are invented here. The City's Directions and Parking page and Downtown Parking / Parking Locations page (both retrieved 2026-12-04) mention Datura\, Evernia\, and/or Sapodilla in general downtown-access and garage listings but do not state this free holiday on-street parking period. No separate parking news release was found\; the public source used is the newsletter page. Source: Mayor's Insider Newsletter for Thursday\, December 3\, 2026 (published 2026-12-03\, retrieved 2026-12-04): https://www.wpb.org/News-Folder/News-2026/120326-Mayors-Insider\; City email "News & Events in the City of West Palm Beach" (Mayor's Insider Newsletter\, Dec 3\, 2026).
+DESCRIPTION:From December 3 through January 3\, enjoy FREE on-street parki
+ ng along Datura and Evernia streets\, west of Sapodilla Avenue\, as state
+ d in the Mayor's Insider Newsletter for Thursday\, December 3\, 2026 (pub
+ lished 2026-12-03\, retrieved 2026-12-04). The newsletter also says to ho
+ p aboard West Palm Move to get to your destination (https://www.wpbmove.c
+ om/). This is a multi-day all-day notice (December 3\, 2026 through Janua
+ ry 3\, 2027\; DTEND January 4\, 2027). No hours of day are published\, an
+ d none are invented here. The City's Directions and Parking page and Down
+ town Parking / Parking Locations page (both retrieved 2026-12-04) mention
+  Datura\, Evernia\, and/or Sapodilla in general downtown-access and garag
+ e listings but do not state this free holiday on-street parking period. N
+ o separate parking news release was found\; the public source used is the
+  newsletter page. Source: Mayor's Insider Newsletter for Thursday\, Decem
+ ber 3\, 2026 (published 2026-12-03\, retrieved 2026-12-04): https://www.w
+ pb.org/News-Folder/News-2026/120326-Mayors-Insider\; City email "News & E
+ vents in the City of West Palm Beach" (Mayor's Insider Newsletter\, Dec 3
+ \, 2026). UPDATE 2026-12-23: the Mayor's Insider Newsletter for Tuesday\,
+  December 22\, 2026 (published 2026-12-22\, retrieved 2026-12-23): https:
+ //www.wpb.org/News-Folder/News-2026/122226-Mayors-Insider-Newsletter\, se
+ ction "Enjoy FREE On-Street Parking This Holiday Season\," repeats: From 
+ December 3 – January 3\, enjoy FREE on-street parking along Datura and 
+ Evernia streets\, west of Sapodilla Avenue\, and mentions West Palm Move.
+  No change. Also cited from the City email "News & Events in the City of 
+ West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026).
 URL:https://www.wpb.org/News-Folder/News-2026/120326-Mayors-Insider
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-audit-committee-2026-11-24@awormus.github.io
@@ -1517,14 +1636,38 @@ URL:https://www.wpb.org/Events-Folder/2027/Library-Advisory-Board-Meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-evt-state-of-city-breakfast-2027-01-28@awormus.github.io
-DTSTAMP:20261218T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;TZID=America/New_York:20270128T070000
 DTEND;TZID=America/New_York:20270128T090000
-SUMMARY:2027 State of the City Breakfast (Chamber of Commerce of the Palm Beaches)
+SUMMARY:2027 State of the City Breakfast (Chamber of Commerce of the Palm 
+ Beaches)
 LOCATION:Palm Beach County Convention Center\, West Palm Beach\, FL
 CATEGORIES:City events
-DESCRIPTION:2027 State of the City Breakfast\, presented by the Chamber of Commerce of the Palm Beaches. Thursday\, January 28\, 2027\, 7:00-9:00 a.m.\, Palm Beach County Convention Center. The City newsletter page (retrieved 2026-12-18) says Mayor Keith A. James delivers his final State of the City address\, celebrating eight years of progress\, and that admission prices and more information are on the event page at palmbeaches.org. The Chamber event page linked from the newsletter and the email (retrieved 2026-12-18) returned HTTP 403 (a bot-check page)\, so the date\, time\, and location are verified only on the City newsletter page. No street address for the convention center is published in the newsletter. Source: City newsletter page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
-URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
+DESCRIPTION:2027 State of the City Breakfast\, presented by the Chamber of
+  Commerce of the Palm Beaches. Thursday\, January 28\, 2027\, 7:00-9:00 a
+ .m.\, Palm Beach County Convention Center. The City newsletter page (retr
+ ieved 2026-12-18) says Mayor Keith A. James delivers his final State of t
+ he City address\, celebrating eight years of progress\, and that admissio
+ n prices and more information are on the event page at palmbeaches.org. T
+ he Chamber event page linked from the newsletter and the email (retrieved
+  2026-12-18) returned HTTP 403 (a bot-check page)\, so the date\, time\, 
+ and location are verified only on the City newsletter page. No street add
+ ress for the convention center is published in the newsletter. Source: Ci
+ ty newsletter page https://www.wpb.org/News-Folder/News-2026/121726-Mayor
+ s-Insider-Newsletter \; City email "News & Events in the City of West Pal
+ m Beach" (Mayor's Insider newsletter\, Dec 17\, 2026). UPDATE 2026-12-23:
+  the Mayor's Insider Newsletter for Tuesday\, December 22\, 2026 (publish
+ ed 2026-12-22\, retrieved 2026-12-23): https://www.wpb.org/News-Folder/Ne
+ ws-2026/122226-Mayors-Insider-Newsletter repeats Thursday\, January 28\, 
+ 2027\, 7 a.m. to 9 a.m.\, Palm Beach County Convention Center\, and says 
+ "For admission prices and more information\, please visit the event page 
+ at palmbeaches.org\," so admission is charged\; no price is stated. The C
+ hamber page was not re-fetched. No change. Also cited from the City email
+  "News & Events in the City of West Palm Beach" (Mayor's Insider newslett
+ er\, Dec 22\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsle
+ tter
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-pr-spring-break-camp-2027-03-22@awormus.github.io
@@ -1539,13 +1682,38 @@ URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cc-meeting-2027-01-04@awormus.github.io
-DTSTAMP:20261218T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;TZID=America/New_York:20270104T170000
 SUMMARY:City Commission Meeting — Agenda not published yet
-LOCATION:City Hall\, Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+LOCATION:City Hall\, Commission Chambers\, 401 Clematis Street\, West Palm
+  Beach\, FL 33401
 CATEGORIES:Commission
-DESCRIPTION:City Commission meeting\, Monday\, January 4\, 2027\, 5:00 p.m.\, City Hall\, 401 Clematis Street. No end time is published. The City site-wide alert "City Commission Meeting Canceled" (seen on the Dec 17 Road and Dock release\, retrieved 2026-12-18) says the December 21 meeting has been canceled and "The next scheduled Mayor and City Commissioners scheduled meeting is at 5 p.m.\, Monday\, January 4\, 2027." The City newsletter page (retrieved 2026-12-18) says the next City Commission meeting will take place on Monday\, January 4\, 2027\, at 5 p.m. at City Hall\, 401 Clematis Street. Meetings & Agendas (retrieved 2026-12-18) does not yet list a January 4\, 2027 City Commission meeting\, and no agenda is posted. Location wording: City Hall / Commission Chambers\, 401 Clematis Street. Source: https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock \; https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter \; City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026).
-URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter
+DESCRIPTION:City Commission meeting\, Monday\, January 4\, 2027\, 5:00 p.m
+ .\, City Hall\, 401 Clematis Street. No end time is published. The City s
+ ite-wide alert "City Commission Meeting Canceled" (seen on the Dec 17 Roa
+ d and Dock release\, retrieved 2026-12-18) says the December 21 meeting h
+ as been canceled and "The next scheduled Mayor and City Commissioners sch
+ eduled meeting is at 5 p.m.\, Monday\, January 4\, 2027." The City newsle
+ tter page (retrieved 2026-12-18) says the next City Commission meeting wi
+ ll take place on Monday\, January 4\, 2027\, at 5 p.m. at City Hall\, 401
+  Clematis Street. Meetings & Agendas (retrieved 2026-12-18) does not yet 
+ list a January 4\, 2027 City Commission meeting\, and no agenda is posted
+ . Location wording: City Hall / Commission Chambers\, 401 Clematis Street
+ . Source: https://www.wpb.org/News-Folder/News-2026/121626-Road-and-Dock 
+ \; https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsle
+ tter \; City email "News & Events in the City of West Palm Beach" (Mayor'
+ s Insider newsletter\, Dec 17\, 2026). UPDATE 2026-12-23: the Mayor's Ins
+ ider Newsletter for Tuesday\, December 22\, 2026 (published 2026-12-22\, 
+ retrieved 2026-12-23): https://www.wpb.org/News-Folder/News-2026/122226-M
+ ayors-Insider-Newsletter repeats that the next City Commission meeting wi
+ ll take place on Monday\, January 4\, 2027\, at 5 p.m. at City Hall\, 401
+  Clematis Street. Meetings & Agendas (retrieved 2026-12-23) still does no
+ t list a January 4\, 2027 City Commission meeting\, and no agenda is post
+ ed. No change. Also cited from the City email "News & Events in the City 
+ of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026).
+URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsle
+ tter
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gwp-kayak-cruise-2027-01-02@awormus.github.io
@@ -1701,47 +1869,169 @@ URL:https://www.wpb.org/Events-Folder/2027/PPRC
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-christmas-closures-2026-12-24@awormus.github.io
-DTSTAMP:20261222T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
-LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Gr
+ assy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature
+  Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
 CATEGORIES:City services
-DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Thursday\, December 24\, 2026. Christmas Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, December 28\; the Mandel Public Library closes at the regular time\, 8:30 p.m.\, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, December 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. No early closure on December 24 is listed for City Hall. The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Gr
+ assy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all 
+ non-essential services will be closed on Thursday\, December 24\, 2026\, 
+ and Friday\, December 25\, 2026\, in observance of Christmas\, and on Fri
+ day\, January 1\, 2027\, in observance of New Year's Day. The Mandel Publ
+ ic Library also will be closed on Saturday\, December 26. This all-day cl
+ osure entry is for Thursday\, December 24\, 2026. Christmas Holiday Opera
+ ting Schedule in the release: City Hall reopens at 8 a.m. on Monday\, Dec
+ ember 28\; the Mandel Public Library closes at the regular time\, 8:30 p.
+ m.\, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, Decem
+ ber 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk T
+ rail reopen at 8 a.m. on Saturday\, December 26. The release says Hog Ham
+ mock Trail will remain open throughout the holiday period\; Owahee Trail 
+ will remain open but is only accessible through the Solid Waste Authority
+  (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain cl
+ osed. No early closure on December 24 is listed for City Hall. The email 
+ listed the closures without the operating schedule\; the schedule comes f
+ rom the release. Source: official release "City Hall\, Mandel Public Libr
+ ary\, Grassy Waters to Close in Observance of the Christmas and New Year'
+ s Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://ww
+ w.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Upd
+ ate: 122126 -City Hall Closed" (Dec 21\, 2026). UPDATE 2026-12-23: the Ma
+ yor's Insider Newsletter for Tuesday\, December 22\, 2026 (published 2026
+ -12-22\, retrieved 2026-12-23): https://www.wpb.org/News-Folder/News-2026
+ /122226-Mayors-Insider-Newsletter\, section "Holiday Closures & Operating
+  Schedule\," restates the same Christmas closures on Thursday\, December 
+ 24\, and Friday\, December 25\, 2026\, for City Hall\, the Mandel Public 
+ Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk 
+ Trail\, and all non-essential services\, and links the Dec 21 release. No
+  change. Also cited from the City email "News & Events in the City of Wes
+ t Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026).
 URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-christmas-closures-2026-12-25@awormus.github.io
-DTSTAMP:20261222T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
-LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+SUMMARY:Christmas holiday closures (City Hall\, Mandel Public Library\, Gr
+ assy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature
+  Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
 CATEGORIES:City services
-DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Friday\, December 25\, 2026. Christmas Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, December 28\; the Mandel Public Library closes at the regular time\, 8:30 p.m.\, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, December 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. No early closure on December 24 is listed for City Hall. Christmas Day trash collection is a separate entry. The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Gr
+ assy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all 
+ non-essential services will be closed on Thursday\, December 24\, 2026\, 
+ and Friday\, December 25\, 2026\, in observance of Christmas\, and on Fri
+ day\, January 1\, 2027\, in observance of New Year's Day. The Mandel Publ
+ ic Library also will be closed on Saturday\, December 26. This all-day cl
+ osure entry is for Friday\, December 25\, 2026. Christmas Holiday Operati
+ ng Schedule in the release: City Hall reopens at 8 a.m. on Monday\, Decem
+ ber 28\; the Mandel Public Library closes at the regular time\, 8:30 p.m.
+ \, on Wednesday\, December 23\, and reopens at 1 p.m. on Sunday\, Decembe
+ r 27\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Tra
+ il reopen at 8 a.m. on Saturday\, December 26. The release says Hog Hammo
+ ck Trail will remain open throughout the holiday period\; Owahee Trail wi
+ ll remain open but is only accessible through the Solid Waste Authority (
+ SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain clos
+ ed. No early closure on December 24 is listed for City Hall. Christmas Da
+ y trash collection is a separate entry. The email listed the closures wit
+ hout the operating schedule\; the schedule comes from the release. Source
+ : official release "City Hall\, Mandel Public Library\, Grassy Waters to 
+ Close in Observance of the Christmas and New Year's Day Holidays" (publis
+ hed 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/N
+ ews-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall 
+ Closed" (Dec 21\, 2026). UPDATE 2026-12-23: the Mayor's Insider Newslette
+ r for Tuesday\, December 22\, 2026 (published 2026-12-22\, retrieved 2026
+ -12-23): https://www.wpb.org/News-Folder/News-2026/122226-Mayors-Insider-
+ Newsletter\, section "Holiday Closures & Operating Schedule\," restates t
+ he same Christmas closures on Thursday\, December 24\, and Friday\, Decem
+ ber 25\, 2026\, for City Hall\, the Mandel Public Library\, the Grassy Wa
+ ters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-ess
+ ential services\, and links the Dec 21 release. No change. Also cited fro
+ m the City email "News & Events in the City of West Palm Beach" (Mayor's 
+ Insider newsletter\, Dec 22\, 2026).
 URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-library-closure-2026-12-26@awormus.github.io
-DTSTAMP:20261222T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mandel Public Library closed (Saturday after Christmas)
-LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, 
+ West Palm Beach\, FL 33401
 CATEGORIES:City services,Library
-DESCRIPTION:The Mandel Public Library also will be closed on Saturday\, December 26\, 2026\, per the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22). City Hall is not listed as closed that day\, and the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, December 26. The library reopens at 1 p.m. on Sunday\, December 27. All-day closure entry. The City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) listed the same Saturday\, December 26 library closure. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+DESCRIPTION:The Mandel Public Library also will be closed on Saturday\, De
+ cember 26\, 2026\, per the official release "City Hall\, Mandel Public Li
+ brary\, Grassy Waters to Close in Observance of the Christmas and New Yea
+ r's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22). City Hal
+ l is not listed as closed that day\, and the Grassy Waters Preserve Natur
+ e Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, Decem
+ ber 26. The library reopens at 1 p.m. on Sunday\, December 27. All-day cl
+ osure entry. The City email "Update: 122126 -City Hall Closed" (Dec 21\, 
+ 2026) listed the same Saturday\, December 26 library closure. Source: off
+ icial release "City Hall\, Mandel Public Library\, Grassy Waters to Close
+  in Observance of the Christmas and New Year's Day Holidays" (published 2
+ 026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2
+ 026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Close
+ d" (Dec 21\, 2026). UPDATE 2026-12-23: the Mayor's Insider Newsletter for
+  Tuesday\, December 22\, 2026 (published 2026-12-22\, retrieved 2026-12-2
+ 3): https://www.wpb.org/News-Folder/News-2026/122226-Mayors-Insider-Newsl
+ etter restates the Dec 24\, Dec 25\, and Jan 1 closures but does not ment
+ ion the Saturday\, December 26 library closure\; that closure remains as 
+ published in the Dec 21 release.
 URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-new-years-closures-2027-01-01@awormus.github.io
-DTSTAMP:20261222T142600Z
+DTSTAMP:20261223T142700Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:New Year's Day holiday closures (City Hall\, Mandel Public Library\, Grassy Waters\, Cypress Boardwalk\, non-essential services)
-LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
+SUMMARY:New Year's Day holiday closures (City Hall\, Mandel Public Library
+ \, Grassy Waters\, Cypress Boardwalk\, non-essential services)
+LOCATION:City Hall\, Mandel Public Library\, Grassy Waters Preserve Nature
+  Center\, and Cypress Boardwalk Trail\, West Palm Beach\, FL
 CATEGORIES:City services
-DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all non-essential services will be closed on Thursday\, December 24\, 2026\, and Friday\, December 25\, 2026\, in observance of Christmas\, and on Friday\, January 1\, 2027\, in observance of New Year's Day. The Mandel Public Library also will be closed on Saturday\, December 26. This all-day closure entry is for Friday\, January 1\, 2027. New Year's Holiday Operating Schedule in the release: City Hall reopens at 8 a.m. on Monday\, January 4\; the Mandel Public Library closes early at 5 p.m. on Thursday\, December 31\, and reopens at 9:30 a.m. on Saturday\, January 2\; the Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m. on Saturday\, January 2. The release says Hog Hammock Trail will remain open throughout the holiday period\; Owahee Trail will remain open but is only accessible through the Solid Waste Authority (SWA) Greenway Trail System\; and Eagle Trail and Apoxee Trail remain closed. New Year's Day trash collection is a separate entry. The City's Meetings & Agendas page (retrieved 2026-12-22) lists "New Year's Day\, City Hall\, Mandel Public Library and all non-essential City services closed. No trash collections today." The email listed the closures without the operating schedule\; the schedule comes from the release. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
+DESCRIPTION:West Palm Beach City Hall\, the Mandel Public Library\, the Gr
+ assy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and all 
+ non-essential services will be closed on Thursday\, December 24\, 2026\, 
+ and Friday\, December 25\, 2026\, in observance of Christmas\, and on Fri
+ day\, January 1\, 2027\, in observance of New Year's Day. The Mandel Publ
+ ic Library also will be closed on Saturday\, December 26. This all-day cl
+ osure entry is for Friday\, January 1\, 2027. New Year's Holiday Operatin
+ g Schedule in the release: City Hall reopens at 8 a.m. on Monday\, Januar
+ y 4\; the Mandel Public Library closes early at 5 p.m. on Thursday\, Dece
+ mber 31\, and reopens at 9:30 a.m. on Saturday\, January 2\; the Grassy W
+ aters Preserve Nature Center and Cypress Boardwalk Trail reopen at 8 a.m.
+  on Saturday\, January 2. The release says Hog Hammock Trail will remain 
+ open throughout the holiday period\; Owahee Trail will remain open but is
+  only accessible through the Solid Waste Authority (SWA) Greenway Trail S
+ ystem\; and Eagle Trail and Apoxee Trail remain closed. New Year's Day tr
+ ash collection is a separate entry. The City's Meetings & Agendas page (r
+ etrieved 2026-12-22) lists "New Year's Day\, City Hall\, Mandel Public Li
+ brary and all non-essential City services closed. No trash collections to
+ day." The email listed the closures without the operating schedule\; the 
+ schedule comes from the release. Source: official release "City Hall\, Ma
+ ndel Public Library\, Grassy Waters to Close in Observance of the Christm
+ as and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12
+ -22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\;
+  City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026). UPDATE 20
+ 26-12-23: the Mayor's Insider Newsletter for Tuesday\, December 22\, 2026
+  (published 2026-12-22\, retrieved 2026-12-23): https://www.wpb.org/News-
+ Folder/News-2026/122226-Mayors-Insider-Newsletter\, section "Holiday Clos
+ ures & Operating Schedule\," restates the same New Year's Day closure on 
+ Friday\, January 1\, 2027\, for City Hall\, the Mandel Public Library\, t
+ he Grassy Waters Preserve Nature Center and Cypress Boardwalk Trail\, and
+  all non-essential services\, and links the Dec 21 release. No change. Al
+ so cited from the City email "News & Events in the City of West Palm Beac
+ h" (Mayor's Insider newsletter\, Dec 22\, 2026).
 URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-christmas-trash-2026-12-25@awormus.github.io
@@ -1772,5 +2062,62 @@ LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West P
 CATEGORIES:Library,City services
 DESCRIPTION:The Mandel Public Library closes early at 5 p.m. on Thursday\, December 31\, 2026\, per the New Year's Holiday Operating Schedule in the official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22). No opening time for December 31 is listed\, so this entry marks the 5 p.m. early close only. The library is closed Friday\, January 1\, 2027\, and reopens at 9:30 a.m. on Saturday\, January 2. The City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026) did not mention this early closure. Source: official release "City Hall\, Mandel Public Library\, Grassy Waters to Close in Observance of the Christmas and New Year's Day Holidays" (published 2026-12-21\, retrieved 2026-12-22): https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed\; City email "Update: 122126 -City Hall Closed" (Dec 21\, 2026).
 URL:https://www.wpb.org/News-Folder/News-2026/122126-City-Hall-Closed
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-evt-natural-areas-festival-2027-01-30@awormus.github.io
+DTSTAMP:20261223T142700Z
+DTSTART;TZID=America/New_York:20270130T130000
+DTEND;TZID=America/New_York:20270130T183000
+SUMMARY:Natural Areas Festival (Palm Beach County ERM) — FREE
+LOCATION:Winding Water Natural Area\, 6161 Haverhill Road\, West Palm Beac
+ h\, FL
+CATEGORIES:City events
+DESCRIPTION:Natural Areas Festival\, Saturday\, January 30\, 2027\, 1:00 p
+ .m.-6:30 p.m.\, at Winding Water Natural Area\, 6161 Haverhill Road\, Wes
+ t Palm Beach. Hosted by Palm Beach County's Environmental Resources Manag
+ ement. The county page (retrieved 2026-12-23) calls it a family-friendly 
+ FREE event celebrating the 31\,000-acre Natural Areas System\, with a fre
+ e 5K fun trail run (registration required in advance on Eventbrite)\, fre
+ e kayak tours (registration details coming soon)\, free guided land tours
+  (sign up day of\, first come\, first served)\, a prescribed fire demonst
+ ration (more details to come)\, a native plant sale\, and a Kids Zone wit
+ h live animals\, face painting\, Touch-a-Truck\, Bioblitz\, games\, and a
+ rts and crafts. The page prints "Winding Water Natural Area"\; the newsle
+ tter prints "Winding Waters Natural Area"\; this calendar follows the cou
+ nty page. The City email "WPB Office of Sustainability Newsletter" (Dec 2
+ 3\, 2026) (web view https://content.govdelivery.com/accounts/FLWPB/bullet
+ ins/436a329) lists January 30\, 2027\, Natural Areas Festival\, and names
+  it as a volunteer opportunity where the Office of Sustainability will ed
+ ucate the public about shoreline restoration such as Vertical Oyster Gard
+ ens. Sources: county page (retrieved 2026-12-23): https://discover.pbc.go
+ v/erm/Pages/Natural-Areas-Festival.aspx\; City email "WPB Office of Susta
+ inability Newsletter" (Dec 23\, 2026) (web view https://content.govdelive
+ ry.com/accounts/FLWPB/bulletins/436a329).
+URL:https://discover.pbc.gov/erm/Pages/Natural-Areas-Festival.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-evt-manateefest-2027-02-06@awormus.github.io
+DTSTAMP:20261223T142700Z
+DTSTART;TZID=America/New_York:20270206T100000
+DTEND;TZID=America/New_York:20270206T160000
+SUMMARY:ManateeFest — Manatee Lagoon's 11th anniversary — FREE
+LOCATION:Manatee Lagoon\, 6000 N. Flagler Drive\, West Palm Beach\, FL
+CATEGORIES:City events
+DESCRIPTION:ManateeFest 2027\, Manatee Lagoon's 11th anniversary celebrati
+ on\, Saturday\, February 6\, 2027\, 10:00 a.m. to 4:00 p.m.\, Manatee Lag
+ oon\, 6000 N. Flagler Drive\, West Palm Beach\, FL. The Manatee Lagoon pa
+ ge (retrieved 2026-12-23) describes a FREE\, family-friendly event with f
+ ace painting\, live music\, photo opportunities with Mia the Manatee\, a 
+ KidsFunZone\, food vendors\, arts and crafts shopping\, and eco-conscious
+  exhibitors\, with complimentary parking and shuttle services (shuttles r
+ un 8:30 a.m. to 5:00 p.m.). The City email "WPB Office of Sustainability 
+ Newsletter" (Dec 23\, 2026) (web view https://content.govdelivery.com/acc
+ ounts/FLWPB/bulletins/436a329) lists February 6\, 2027\, ManateeFest\, "M
+ anatee Lagoon's 11th anniversary\," and names it as a volunteer opportuni
+ ty for the Office of Sustainability. Sources: ManateeFest page (retrieved
+  2026-12-23): https://visitmanateelagoon.com/manateefest/\; City email "W
+ PB Office of Sustainability Newsletter" (Dec 23\, 2026) (web view https:/
+ /content.govdelivery.com/accounts/FLWPB/bulletins/436a329).
+URL:https://visitmanateelagoon.com/manateefest/
 END:VEVENT
 END:VCALENDAR
