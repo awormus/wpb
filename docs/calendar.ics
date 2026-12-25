@@ -580,15 +580,51 @@ URL:https://mandel-fl.whofi.com/calendar?search_events=Search&keyword_search=&ta
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-winter-reading-program-2026-12-01@awormus.github.io
-DTSTAMP:20261218T142600Z
+DTSTAMP:20261225T142300Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270201
 SUMMARY:Winter Reading Challenge: Starry Nights & Reading Lights
-LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+LOCATION:Mandel Public Library of West Palm Beach\, 411 Clematis Street\, 
+ West Palm Beach\, FL 33401
 CATEGORIES:Library
-DESCRIPTION:Winter Reading Challenge: Starry Nights & Reading Lights. The library's event page (retrieved 2026-12-11) now titles this "Winter Reading Challenge: Starry Nights & Reading Lights" and lists it as an all-day\, in-person program for All Ages from Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027: earn free books by reading this winter\, and log reading into the Beanstack app or website to be eligible for free books and prize drawings. Log reading at https://mandelpubliclibrary.beanstack.com/reader365 . Title note: the page title read "Winter Reading Program" when first retrieved on 2026-11-13 and 2026-11-27\; this entry now follows the current page title\, which matches the library emails. Audience note: an earlier library newsletter\, "It's National Native American Heritage Month" (Nov 12\, 2026)\, described the program as teens earning free books\; the event page and the later emails list All Ages. Cited from Mandel Public Library emails "Winter Programs starts now!" (Nov 26\, 2026) and "Make This Winter One to Remember!" (Dec 10\, 2026)\, and from City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) (which lists the Winter Reading Challenge running through January 31\, 2027 at Mandel Public Library\, 411 Clematis Street\, with an all-ages reading log in Beanstack). Source: event page: https://mandel-fl.whofi.com/calendar/event/356219 . UPDATE 2026-12-18: the library event page (retrieved 2026-12-18) still lists Tuesday\, December 1\, 2026 through Sunday\, January 31\, 2027\, All Day\, All Ages. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which says readers of all ages can join the Winter Reading Challenge\, "running from now through January 31." No difference found.
+DESCRIPTION:Winter Reading Challenge: Starry Nights & Reading Lights. The 
+ library's event page (retrieved 2026-12-11) now titles this "Winter Readi
+ ng Challenge: Starry Nights & Reading Lights" and lists it as an all-day\
+ , in-person program for All Ages from Tuesday\, December 1\, 2026 through
+  Sunday\, January 31\, 2027: earn free books by reading this winter\, and
+  log reading into the Beanstack app or website to be eligible for free bo
+ oks and prize drawings. Log reading at https://mandelpubliclibrary.beanst
+ ack.com/reader365 . Title note: the page title read "Winter Reading Progr
+ am" when first retrieved on 2026-11-13 and 2026-11-27\; this entry now fo
+ llows the current page title\, which matches the library emails. Audience
+  note: an earlier library newsletter\, "It's National Native American Her
+ itage Month" (Nov 12\, 2026)\, described the program as teens earning fre
+ e books\; the event page and the later emails list All Ages. Cited from M
+ andel Public Library emails "Winter Programs starts now!" (Nov 26\, 2026)
+  and "Make This Winter One to Remember!" (Dec 10\, 2026)\, and from City 
+ email "News & Events in the City of West Palm Beach" (Mayor's Insider new
+ sletter\, Dec 10\, 2026) (which lists the Winter Reading Challenge runnin
+ g through January 31\, 2027 at Mandel Public Library\, 411 Clematis Stree
+ t\, with an all-ages reading log in Beanstack). Source: event page: https
+ ://mandel-fl.whofi.com/calendar/event/356219 . UPDATE 2026-12-18: the lib
+ rary event page (retrieved 2026-12-18) still lists Tuesday\, December 1\,
+  2026 through Sunday\, January 31\, 2027\, All Day\, All Ages. Also cited
+  from the City email "News & Events in the City of West Palm Beach" (Mayo
+ r's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/
+ News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which says read
+ ers of all ages can join the Winter Reading Challenge\, "running from now
+  through January 31." No difference found. UPDATE 2026-12-25: the City pa
+ ge "Winter Reading Challenge 2026-2027" (retrieved 2026-12-25): https://w
+ ww.wpb.org/Departments/Mandel-Public-Library-of-West-Palm-Beach/Activitie
+ s/Special-Events/Winter-Reading-Challenge-Main lists "Winter Reading Chal
+ lenge for All Ages | December 1\, 2026 – January 31\, 2027" and says re
+ aders of all ages can earn free books by logging reading in the Beanstack
+  app or website to be eligible for free books and prize drawings. No chan
+ ge to dates or audience. Also cited from the Mandel Public Library email 
+ "Let's Close Out 2026 and Ring In the New Year!" (Dec 24\, 2026)\, which 
+ says the challenge is open through January 31\, 2027.
 URL:https://mandel-fl.whofi.com/calendar/event/356219
-SEQUENCE:3
+SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-lib-upcycled-art-2026-12-01@awormus.github.io
@@ -2119,5 +2155,174 @@ DESCRIPTION:ManateeFest 2027\, Manatee Lagoon's 11th anniversary celebrati
  PB Office of Sustainability Newsletter" (Dec 23\, 2026) (web view https:/
  /content.govdelivery.com/accounts/FLWPB/bulletins/436a329).
 URL:https://visitmanateelagoon.com/manateefest/
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-soul-line-dancing-2026-12-28@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20261228T173000
+DTEND;TZID=America/New_York:20261228T183000
+SUMMARY:Soul Line Dancing
+LOCATION:Prefunction Lobby\, 3rd floor\, Mandel Public Library of West Pal
+ m Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library
+DESCRIPTION:For adults. Soul line dancing is choreographed dance moves per
+ formed to R&B\, hip-hop\, soul\, and contemporary music. Learn the dance 
+ steps and enjoy the benefits of a fun\, moderate aerobic workout every Mo
+ nday. No partner needed. Monday\, December 28\, 2026\, 5:30–6:30 p.m.\,
+  Prefunction Lobby\, 3rd floor (Adult Wellness\, in person). The page des
+ cribes it as weekly on Mondays\; only this date is added here. The email 
+ listed the date but no time or room\; those are taken from the event page
+  (retrieved 2026-12-25). Source: event page (retrieved 2026-12-25): https
+ ://mandel-fl.whofi.com/calendar/event/228508\; Mandel Public Library emai
+ l "Let's Close Out 2026 and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/228508
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-lego-play-2026-12-30@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T150000
+SUMMARY:LEGO Play (grades K-5)
+LOCATION:KidSpace Homework\, 3rd floor\, Mandel Public Library of West Pal
+ m Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids
+DESCRIPTION:For kids in grades K-5. Drop into KidSpace and use your imagin
+ ation and engineering skills to build anything you can dream up! All mate
+ rials are provided\; self-led program. Wednesday\, December 30\, 2026\, 2
+ :00–3:00 p.m.\, KidSpace Homework\, 3rd floor (in person). The email li
+ sted the date but no time or room\; those are taken from the event page (
+ retrieved 2026-12-25). Source: event page (retrieved 2026-12-25): https:/
+ /mandel-fl.whofi.com/calendar/event/356294\; Mandel Public Library email 
+ "Let's Close Out 2026 and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/356294
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-new-years-eve-eve-party-2026-12-30@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T150000
+SUMMARY:New Year's Eve Eve Party (teens and tweens\, grades 6-12)
+LOCATION:TeenSource\, 2nd floor\, Mandel Public Library of West Palm Beach
+ \, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids
+DESCRIPTION:For teens and tweens in grades 6-12. End the year off right by
+  stopping by to enjoy games\, crafts and snacks! Wednesday\, December 30\
+ , 2026\, 2:00–3:00 p.m.\, TeenSource\, 2nd floor (in person). Title not
+ e: the email calls it "New Year's Eve Party"\; the event page (retrieved 
+ 2026-12-25) titles it "New Year's Eve Eve Party" (it is on December 30)\,
+  and this entry follows the page. Date\, time\, and room match the email.
+  Source: event page (retrieved 2026-12-25): https://mandel-fl.whofi.com/c
+ alendar/event/355954\; Mandel Public Library email "Let's Close Out 2026 
+ and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/355954
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-computer-learning-lab-2027-01-03@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T150000
+SUMMARY:Computer Learning Lab
+LOCATION:Computer Lab\, 2nd floor\, Mandel Public Library of West Palm Bea
+ ch\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Technology
+DESCRIPTION:For adults. Practice your skills or learn something new. Frien
+ dly volunteers are available to get you started or answer questions about
+  Microsoft Office\, Google Workspace\, email\, uploads\, downloads\, and 
+ more. Seating is limited. Sunday\, January 3\, 2027\, 1:00–3:00 p.m.\, 
+ Computer Lab\, 2nd floor (Adult Computers & Technology\, in person). Orga
+ nizer: Career and Technology Programs\, (561) 868-7760. The email listed 
+ the date but no time or room\; those are taken from the event page (retri
+ eved 2026-12-25). Source: event page (retrieved 2026-12-25): https://mand
+ el-fl.whofi.com/calendar/event/367398\; Mandel Public Library email "Let'
+ s Close Out 2026 and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/367398
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-pb-opera-barber-of-seville-2027-01-04@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20270104T160000
+DTEND;TZID=America/New_York:20270104T163000
+SUMMARY:Palm Beach Opera Story Time Series: The Barber of Seville (family 
+ sing-along)
+LOCATION:Kids Program Space\, 3rd floor\, Mandel Public Library of West Pa
+ lm Beach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids,Music
+DESCRIPTION:For families with kids of all ages. Get whisked away to Sevill
+ e to find out if Figaro\, the Barber of Seville\, can help Count Almaviva
+  and Rosina fall in love! In this singalong storytelling experience\, chi
+ ldren learn about opera and meet some of opera's most beloved characters.
+  Palm Beach Opera's Story Time Series is part of the Douglas and Delphine
+  Daft Education & Engagement Programs\, with additional support from the 
+ Palm Beach Opera Guild. Space is limited\, and in-person sign-up begins i
+ n KidSpace at 4 p.m. Monday\, January 4\, 2027\, 4:00–4:30 p.m.\, Kids 
+ Program Space\, 3rd floor. The page's audience tag is "Kids Grades K - 5t
+ h" while the description says families with kids of all ages. Date\, time
+ \, and room match the email. Source: event page (retrieved 2026-12-25): h
+ ttps://mandel-fl.whofi.com/calendar/event/356296\; Mandel Public Library 
+ email "Let's Close Out 2026 and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/356296
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-teens-who-meditate-2027-01-05@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T164500
+SUMMARY:Teens Who Meditate
+LOCATION:TeenSource\, 2nd floor\, Mandel Public Library of West Palm Beach
+ \, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Kids
+DESCRIPTION:For teens and tweens in grades 6-12. Join instructor Shanna in
+  a welcoming\, relaxed space to explore meditation. Through fun\, beginne
+ r-friendly gatherings\, we'll explore different meditation styles\, sacre
+ d hand gestures (mudras)\, animal symbolism and energies\, breathwork\, a
+ nd guided visualizations. No experience is required. Tuesday\, January 5\
+ , 2027\, 4:00–4:45 p.m.\, TeenSource\, 2nd floor (Teens Movement\, in p
+ erson). The email listed the date but no time or room\; those are taken f
+ rom the event page (retrieved 2026-12-25). Separate from the Dec 1\, 2026
+  session (wpb-lib-teens-who-meditate-2026-12-01). Source: event page (ret
+ rieved 2026-12-25): https://mandel-fl.whofi.com/calendar/event/362634\; M
+ andel Public Library email "Let's Close Out 2026 and Ring In the New Year
+ !" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/362634
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-creative-writing-workshop-2027-01-06@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T200000
+SUMMARY:Creative Writing Workshop
+LOCATION:Clematis Room\, 3rd floor\, Mandel Public Library of West Palm Be
+ ach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Arts
+DESCRIPTION:For adults. This session\, led by Christena Carollo\, Digital 
+ Marketing Strategist\, will begin with a writing exercise and includes ti
+ me to share work and receive helpful feedback in a fun and friendly space
+ . Wednesday\, January 6\, 2027\, 6:30–8:00 p.m.\, Clematis Room\, 3rd f
+ loor (Adult Lecture\, in person). Date\, time\, and room match the email.
+  Source: event page (retrieved 2026-12-25): https://mandel-fl.whofi.com/c
+ alendar/event/362027\; Mandel Public Library email "Let's Close Out 2026 
+ and Ring In the New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/362027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-lib-declutter-your-phone-2027-01-07@awormus.github.io
+DTSTAMP:20261225T142300Z
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T120000
+SUMMARY:Decluttering Your Phone for Calm and Productivity
+LOCATION:Hibiscus Room\, 3rd floor\, Mandel Public Library of West Palm Be
+ ach\, 411 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Library,Technology
+DESCRIPTION:For adults. Amy Bergman\, professional organizer and Chief Org
+ anizing Officer of Amyzing Spaces\, will share practical strategies to ma
+ ke your phone feel less overwhelming and more supportive\, including orga
+ nizing photos\, simplifying apps\, reducing digital clutter\, and making 
+ better use of built-in tools like Notes and Reminders. Thursday\, January
+  7\, 2027\, 11:00 a.m.–12:00 p.m.\, Hibiscus Room\, 3rd floor (Adult Le
+ cture\, in person). Date\, time\, and room match the email. Source: event
+  page (retrieved 2026-12-25): https://mandel-fl.whofi.com/calendar/event/
+ 362045\; Mandel Public Library email "Let's Close Out 2026 and Ring In th
+ e New Year!" (Dec 24\, 2026).
+URL:https://mandel-fl.whofi.com/calendar/event/362045
 END:VEVENT
 END:VCALENDAR
