@@ -162,9 +162,9 @@ BEGIN:VEVENT
 UID:wpb-cc-agenda-review-2026-12-30@awormus.github.io
 DTSTAMP:20261005T130445Z
 DTSTART;TZID=America/New_York:20261230T110000
-SUMMARY:City Commission Agenda Review — Agenda not published yet
+SUMMARY:City Commission Agenda Review — DRAFT Jan 4 agendas available
 LOCATION:Zoom
-DESCRIPTION:Agenda not published yet. Date and time as listed on the City's City Commission Agenda Review 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026 The City lists no end time for this date. Zoom link as listed there: https://us06web.zoom.us/j/89960741484 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas
+DESCRIPTION:Agenda not published yet. Date and time as listed on the City's City Commission Agenda Review 2026 event page (retrieved 2026-10-05): https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026 The City lists no end time for this date. Zoom link as listed there: https://us06web.zoom.us/j/89960741484 Meetings hub: https://www.wpb.org/Our-City/Meetings-Agendas UPDATE 2026-12-28: the City Commission Agenda Review 2026 event page (next date Wednesday\, December 30\, 2026\, 11:00 AM\; retrieved 2026-12-28) links the DRAFT City Commission agenda for January 4\, 2027 and the DRAFT CRA agenda for January 4\, 2027. The Weekly Meeting List for December 28\, 2026–January 1\, 2027 (Final\, 12/23/2026) lists 11:00 AM City Commission Agenda Review on Wednesday\, December 30\, and gives the Zoom link http://us06web.zoom.us/j/89960741484 .
 URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
 END:VEVENT
 BEGIN:VEVENT
@@ -1720,7 +1720,7 @@ BEGIN:VEVENT
 UID:wpb-cc-meeting-2027-01-04@awormus.github.io
 DTSTAMP:20261223T142700Z
 DTSTART;TZID=America/New_York:20270104T170000
-SUMMARY:City Commission Meeting — Agenda not published yet
+SUMMARY:City Commission Meeting — DRAFT agenda available
 LOCATION:City Hall\, Commission Chambers\, 401 Clematis Street\, West Palm
   Beach\, FL 33401
 CATEGORIES:Commission
@@ -1746,10 +1746,10 @@ DESCRIPTION:City Commission meeting\, Monday\, January 4\, 2027\, 5:00 p.m
   Clematis Street. Meetings & Agendas (retrieved 2026-12-23) still does no
  t list a January 4\, 2027 City Commission meeting\, and no agenda is post
  ed. No change. Also cited from the City email "News & Events in the City 
- of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026).
+ of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026). UPDATE 2026-12-28: a DRAFT agenda for January 4\, 2027 is linked from the City Commission Agenda Review 2026 event page (retrieved 2026-12-28): https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026 . Draft PDF: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-city-commission-agendas/01_04_27_draft-city-commission-agenda.pdf . The same event page links the DRAFT CRA agenda for January 4\, 2027 at 4:00 PM: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-cra-agendas/01_04_27_draft-cra-agenda.pdf . Meetings & Agendas (retrieved 2026-12-28) still does not list the January 4 City Commission meeting. No final agenda or pass/fail sheet is posted. Site summary: https://awormus.github.io/wpb/commission/2027-01-04/
 URL:https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsle
  tter
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gwp-kayak-cruise-2027-01-02@awormus.github.io
@@ -2324,5 +2324,57 @@ DESCRIPTION:For adults. Amy Bergman\, professional organizer and Chief Org
  362045\; Mandel Public Library email "Let's Close Out 2026 and Ring In th
  e New Year!" (Dec 24\, 2026).
 URL:https://mandel-fl.whofi.com/calendar/event/362045
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cra-meeting-2027-01-04@awormus.github.io
+DTSTAMP:20261228T141500Z
+DTSTART;TZID=America/New_York:20270104T160000
+SUMMARY:CRA Meeting — DRAFT agenda available
+LOCATION:401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Community Redevelopment Agency draft agenda prints Monday\, January 4\, 2027\, 4:00 PM. No end time or meeting room is printed on that draft. The draft is linked from the City Commission Agenda Review 2026 event page and listed in the January 2027 CRA agendas folder (both retrieved 2026-12-28). Draft PDF: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-cra-agendas/01_04_27_draft-cra-agenda.pdf . The draft includes Resolution No. 27-1 authorizing the acquisition of real property located at 824 6th Street by assignment of a purchase contract for $450\,000. Site text: https://awormus.github.io/wpb/commission/2027-01-04/cra-agenda.html
+URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-ecr-board-2027-01-06@awormus.github.io
+DTSTAMP:20261228T141500Z
+DTSTART;TZID=America/New_York:20270106T090000
+SUMMARY:ECR Board Meeting
+LOCATION:City Hall 1st Floor Flagler Gallery\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Monthly meeting of the ECR Board\, Wednesday\, January 6\, 2027\, 9:00 AM. No end time listed. Agenda not published yet: the City ECR Board Meetings event page (retrieved 2026-12-28) links no agenda: https://www.wpb.org/Events-Folder/2027/ECR-Board-Meetings . Also listed on Meetings & Agendas (retrieved 2026-12-28): https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/ECR-Board-Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-hpb-2027-01-26@awormus.github.io
+DTSTAMP:20261228T141500Z
+DTSTART;TZID=America/New_York:20270126T163000
+SUMMARY:Historic Preservation Board Meeting — Agenda not published yet
+LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Monthly Historic Preservation Board meeting\, Tuesday\, January 26\, 2027\, 4:30 PM. No end time listed. Agenda not published yet: the City Historic Preservation Board event page (retrieved 2026-12-28) links no agenda or packet: https://www.wpb.org/Events-Folder/2027/HPB . Also listed on Meetings & Agendas (retrieved 2026-12-28): https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/HPB
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-401a-457b-2027-01-28@awormus.github.io
+DTSTAMP:20261228T141500Z
+DTSTART;TZID=America/New_York:20270128T100000
+DTEND;TZID=America/New_York:20270128T120000
+SUMMARY:401a Plan & 457b Plan — Agenda not published yet
+LOCATION:City Hall\, Flagler Gallery\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:Defined Contribution (401a) Administrative Committee and Deferred Compensation (457b) Advisory Committee\, Thursday\, January 28\, 2027\, 10:00 AM to 12:00 PM\, City Hall\, Flagler Gallery\, 401 Clematis Street. Agenda not published yet: the City event page (retrieved 2026-12-28) links no agenda: https://www.wpb.org/Events-Folder/2027/401a-Plan-457b-Plan . Also listed on Meetings & Agendas (retrieved 2026-12-28): https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/401a-Plan-457b-Plan
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-veba-2027-02-04@awormus.github.io
+DTSTAMP:20261228T141500Z
+DTSTART;TZID=America/New_York:20270204T100000
+DTEND;TZID=America/New_York:20270204T113000
+SUMMARY:VEBA Trust Fund — Agenda not published yet
+LOCATION:City Hall\, Flagler Gallery\, 401 Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:Boards
+DESCRIPTION:VEBA Trust Fund Elected Officials\, Mgmt. I & II Classifications Plan and the General Employees Plan\, Thursday\, February 4\, 2027\, 10:00 AM to 11:30 AM\, City Hall\, Flagler Gallery\, 401 Clematis Street. Agenda not published yet: the City event page (retrieved 2026-12-28) links no agenda: https://www.wpb.org/Events-Folder/2027/VEBA-Trust-Fund . Also listed on Meetings & Agendas (retrieved 2026-12-28): https://www.wpb.org/Our-City/Meetings-Agendas
+URL:https://www.wpb.org/Events-Folder/2027/VEBA-Trust-Fund
 END:VEVENT
 END:VCALENDAR
