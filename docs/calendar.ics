@@ -324,71 +324,15 @@ SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-hip-nye-2026-12-31@awormus.github.io
-DTSTAMP:20261223T142700Z
+DTSTAMP:20261230T142200Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:Sandi's New Year's Eve with Ferris and Fireworks — FREE
 LOCATION:The Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL
 CATEGORIES:City events,Holiday in Paradise
-DESCRIPTION:Holiday in Paradise season finale. The official event page "Sa
- ndi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) list
- s FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\,
-  100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energ
- y South Florida party band (the page says the group features Grammy-winni
- ng musicians). Food and drinks available for purchase\; Ferris wheel ride
- s available. As the clock strikes midnight\, fireworks will light up the 
- sky with a 15-minute display over the Intracoastal Waterway\, presented b
- y the Flagler Museum. The event page also has a "New Year's Eve Parking" 
- heading that says "Details coming soon!" A Sandi's New Year's Eve module 
- on the Schedule of Holiday Events page lists "FREE! Thursday\, December 3
- 1\, 8:00 p.m.-Midnight" for the same event. This calendar follows the ded
- icated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news rele
- ase described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; t
- he dedicated event page does not restate an 8 p.m. party start. Sandi mus
- ic and light show hours on New Year's Eve are listed separately on the Mu
- sic & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for 
- those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on 
- December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks
-  Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\,
-  retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-
- HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Resi
- dents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-
- Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 202
- 6-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-i
- n-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday
-  UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists FRE
- E! Thursday\, December 31\, 6:00 p.m.-Midnight\, The Great Lawn\, 100 N. 
- Clematis Street\, DJ Reflex with Wonderama\, and a 15-minute midnight fir
- eworks display over the Intracoastal Waterway presented by the Flagler Mu
- seum\; "New Year's Eve Parking" still says "Details coming soon!" Also ci
- ted from the City email "News & Events in the City of West Palm Beach" (M
- ayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.o
- rg/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists 
- FREE admission\, Thursday\, December 31\, 6 p.m.-midnight\, The Great Law
- n\, 100 N. Clematis Street. No difference found. UPDATE 2026-12-23: TIME 
- CHANGED. The dedicated event page "Sandi's New Year's Eve with Ferris & F
- ireworks" (retrieved 2026-12-23) now lists "FREE! Thursday\, December 31\
- , 8:00 p.m.-Midnight" at The Great Lawn\, 100 N. Clematis Street\, with t
- he same DJ Reflex and Wonderama program and the 15-minute midnight firewo
- rks display presented by the Flagler Museum\; "New Year's Eve Parking" st
- ill says "Details coming soon!" The Schedule of Holiday Events page (retr
- ieved 2026-12-23) also lists the event as 8:00 p.m.-Midnight. The Mayor's
-  Insider Newsletter for Tuesday\, December 22\, 2026 (published 2026-12-2
- 2\, retrieved 2026-12-23): https://www.wpb.org/News-Folder/News-2026/1222
- 26-Mayors-Insider-Newsletter lists FREE admission\, Thursday\, December 3
- 1\, 8 p.m. – midnight\, The Great Lawn\, 100 N. Clematis Street. The De
- c 17 newsletter and the event page as retrieved on 2026-11-24 and 2026-12
- -18 listed 6:00 p.m.-Midnight\, which this calendar followed until now. T
- his calendar now follows the public event page's 8:00 p.m.-Midnight windo
- w\; DTSTART changed from 6:00 p.m. to 8:00 p.m. Related Dec 31 hours are 
- unchanged: the Ferris Wheel page lists 6:00 p.m.-Midnight on December 31\
- , and the Sandi's Music & Light Shows page lists special New Year's Eve h
- ours 8:00 p.m.-Midnight. Also cited from the City email "News & Events in
-  the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026
- ).
-URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Parad
- ise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks
-SEQUENCE:3
+DESCRIPTION:Holiday in Paradise season finale. The official event page "Sandi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-11-24) lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, at The Great Lawn\, 100 N. Clematis Street. DJ Reflex teams up with Wonderama\, a high-energy South Florida party band (the page says the group features Grammy-winning musicians). Food and drinks available for purchase\; Ferris wheel rides available. As the clock strikes midnight\, fireworks will light up the sky with a 15-minute display over the Intracoastal Waterway\, presented by the Flagler Museum. The event page also has a "New Year's Eve Parking" heading that says "Details coming soon!" A Sandi's New Year's Eve module on the Schedule of Holiday Events page lists "FREE! Thursday\, December 31\, 8:00 p.m.-Midnight" for the same event. This calendar follows the dedicated event page's 6:00 p.m.-Midnight window. The Nov 9\, 2026 news release described Sandi shows 6 p.m.-midnight and a party 8 p.m.-midnight\; the dedicated event page does not restate an 8 p.m. party start. Sandi music and light show hours on New Year's Eve are listed separately on the Music & Light Shows page as 8:00 p.m.-Midnight (a schedule-page module for those shows instead says 6:00 p.m.-Midnight). Ferris Wheel page hours on December 31 are 6:00 p.m.-Midnight. Source: City news release "City Kicks Off the Holiday Season with Holiday in Paradise" (published 2026-11-09\, retrieved 2026-11-09): https://www.wpb.org/News-Folder/News-2026/110926-HiP-kickoff\; event page (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks\; Schedule of Holiday Events (retrieved 2026-11-24): https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events. More info: https://wpb.org/holiday UPDATE 2026-12-18: the event page (retrieved 2026-12-18) still lists FREE! Thursday\, December 31\, 6:00 p.m.-Midnight\, The Great Lawn\, 100 N. Clematis Street\, DJ Reflex with Wonderama\, and a 15-minute midnight fireworks display over the Intracoastal Waterway presented by the Flagler Museum\; "New Year's Eve Parking" still says "Details coming soon!" Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists FREE admission\, Thursday\, December 31\, 6 p.m.-midnight\, The Great Lawn\, 100 N. Clematis Street. No difference found. UPDATE 2026-12-23: TIME CHANGED. The dedicated event page "Sandi's New Year's Eve with Ferris & Fireworks" (retrieved 2026-12-23) now lists "FREE! Thursday\, December 31\, 8:00 p.m.-Midnight" at The Great Lawn\, 100 N. Clematis Street\, with the same DJ Reflex and Wonderama program and the 15-minute midnight fireworks display presented by the Flagler Museum\; "New Year's Eve Parking" still says "Details coming soon!" The Schedule of Holiday Events page (retrieved 2026-12-23) also lists the event as 8:00 p.m.-Midnight. The Mayor's Insider Newsletter for Tuesday\, December 22\, 2026 (published 2026-12-22\, retrieved 2026-12-23): https://www.wpb.org/News-Folder/News-2026/122226-Mayors-Insider-Newsletter lists FREE admission\, Thursday\, December 31\, 8 p.m. – midnight\, The Great Lawn\, 100 N. Clematis Street. The Dec 17 newsletter and the event page as retrieved on 2026-11-24 and 2026-12-18 listed 6:00 p.m.-Midnight\, which this calendar followed until now. This calendar now follows the public event page's 8:00 p.m.-Midnight window\; DTSTART changed from 6:00 p.m. to 8:00 p.m. Related Dec 31 hours are unchanged: the Ferris Wheel page lists 6:00 p.m.-Midnight on December 31\, and the Sandi's Music & Light Shows page lists special New Year's Eve hours 8:00 p.m.-Midnight. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 22\, 2026). UPDATE 2026-12-30: the dedicated event page (retrieved 2026-12-30) still lists FREE! Thursday\, December 31\, 8:00 p.m.-Midnight\, The Great Lawn\, 100 N. Clematis Street\, with DJ Reflex and Wonderama\, Ferris wheel rides\, and a 15-minute midnight fireworks display presented by the Flagler Museum. The "New Year's Eve Parking" section\, which previously said "Details coming soon!"\, now shows a parking map image (2026 NYE Parking Map.jpg): https://www.wpb.org/files/assets/city/v/1/community-events/images/hip_holiday-in-paradise/new-years-eve/2026-nye-parking-map.jpg . Also cited from the West Palm Beach Community Events email "Ring in 2027 with Sandi\, Ferris & Fireworks!" (Dec 29\, 2026)\, which lists the same date\, time\, location\, and details. No difference between this email and the event page.
+URL:https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandi’s-New-Year’s-Eve-with-Ferris-and-Fireworks
+SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-pickleball-demo-2026-12-05@awormus.github.io
@@ -2327,13 +2271,15 @@ URL:https://mandel-fl.whofi.com/calendar/event/362045
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-cra-meeting-2027-01-04@awormus.github.io
-DTSTAMP:20261228T141500Z
+DTSTAMP:20261230T142200Z
 DTSTART;TZID=America/New_York:20270104T160000
+DTEND;TZID=America/New_York:20270104T165500
 SUMMARY:CRA Meeting — DRAFT agenda available
-LOCATION:401 Clematis Street\, West Palm Beach\, FL 33401
+LOCATION:City Hall\, City Commission Chambers\, 401 Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:Boards
-DESCRIPTION:Community Redevelopment Agency draft agenda prints Monday\, January 4\, 2027\, 4:00 PM. No end time or meeting room is printed on that draft. The draft is linked from the City Commission Agenda Review 2026 event page and listed in the January 2027 CRA agendas folder (both retrieved 2026-12-28). Draft PDF: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-cra-agendas/01_04_27_draft-cra-agenda.pdf . The draft includes Resolution No. 27-1 authorizing the acquisition of real property located at 824 6th Street by assignment of a purchase contract for $450\,000. Site text: https://awormus.github.io/wpb/commission/2027-01-04/cra-agenda.html
+DESCRIPTION:Community Redevelopment Agency draft agenda prints Monday\, January 4\, 2027\, 4:00 PM. No end time or meeting room is printed on that draft. The draft is linked from the City Commission Agenda Review 2026 event page and listed in the January 2027 CRA agendas folder (both retrieved 2026-12-28). Draft PDF: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-cra-agendas/01_04_27_draft-cra-agenda.pdf . The draft includes Resolution No. 27-1 authorizing the acquisition of real property located at 824 6th Street by assignment of a purchase contract for $450\,000. Site text: https://awormus.github.io/wpb/commission/2027-01-04/cra-agenda.html UPDATE 2026-12-30: the City's Meetings & Agendas page and the 2027 Community Redevelopment Agency Meeting event page (both retrieved 2026-12-30) list Monday\, January 4\, 2027\, 4:00 PM to 4:55 PM\, City Hall\, City Commission Chambers\, 401 Clematis Street\, 33401. DTEND and the room were added from those published listings. The 2027 event page links a draft agenda: https://www.wpb.org/files/assets/city/v/1/city-clerk/documents/agendas/2027-agendas/2027-draft-cra-agendas/01-january/01_04_27_draft-cra-agenda.pdf . Also cited from the City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026)\, which lists the CRA Board Meeting on Monday\, January 4\, 2027\, at 4:00 p.m.\, City Hall\, 401 Clematis Street\; no conflict. Sources: https://www.wpb.org/Our-City/Meetings-Agendas \; https://www.wpb.org/Events-Folder/2027/CRA-Meetings
 URL:https://www.wpb.org/Events-Folder/2026/City-Commission-Agenda-Review-2026
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-ecr-board-2027-01-06@awormus.github.io
@@ -2376,5 +2322,46 @@ LOCATION:City Hall\, Flagler Gallery\, 401 Clematis Street\, West Palm Beach\, F
 CATEGORIES:Boards
 DESCRIPTION:VEBA Trust Fund Elected Officials\, Mgmt. I & II Classifications Plan and the General Employees Plan\, Thursday\, February 4\, 2027\, 10:00 AM to 11:30 AM\, City Hall\, Flagler Gallery\, 401 Clematis Street. Agenda not published yet: the City event page (retrieved 2026-12-28) links no agenda: https://www.wpb.org/Events-Folder/2027/VEBA-Trust-Fund . Also listed on Meetings & Agendas (retrieved 2026-12-28): https://www.wpb.org/Our-City/Meetings-Agendas
 URL:https://www.wpb.org/Events-Folder/2027/VEBA-Trust-Fund
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-craab-2027-01-22@awormus.github.io
+DTSTAMP:20261230T142200Z
+DTSTART;TZID=America/New_York:20270122T083000
+SUMMARY:CRAAB (Community Redevelopment Agency Advisory Board) Meeting
+LOCATION:Pleasant City Community Center\, 500 22nd Street\, West Palm Beach\, FL 33407
+CATEGORIES:Boards
+DESCRIPTION:CRA Advisory Board (CRAAB) meeting\, Friday\, January 22\, 2027\, 8:30 a.m.\, Pleasant City Community Center\, 500 22nd Street. No end time is published. The City's CRA Advisory Board page (retrieved 2026-12-30) confirms "Friday\, January 22\, 2027 8:30 a.m. at the Pleasant City Community Center." The City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026) prints "Friday\, January 22nd\, 2026"\; January 22\, 2026 was a Thursday\, and January 22\, 2027 is a Friday. This calendar follows the public page. The street address is from the email. Source: https://www.wpb.org/Departments/Community-Redevelopment-Agency/CRA-Advisory-Board \; City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026).
+URL:https://www.wpb.org/Departments/Community-Redevelopment-Agency/CRA-Advisory-Board
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-evt-lunch-level-up-2027-01-28@awormus.github.io
+DTSTAMP:20261230T142200Z
+DTSTART;TZID=America/New_York:20270128T110000
+DTEND;TZID=America/New_York:20270128T130000
+SUMMARY:Lunch & Level Up Series: Marketing Strategies for Small Businesses
+LOCATION:Urban League of Palm Beach County Main Office\, 1700 N. Australian Avenue\, West Palm Beach\, FL 33407
+CATEGORIES:City events
+DESCRIPTION:Hosted by the Urban League of Palm Beach County & Treasure Coast. Lunch and learn for aspiring entrepreneurs and existing small business owners on marketing strategies to increase brand visibility\, attract new customers\, strengthen digital presence\, and position a business for growth. Thursday\, January 28\, 2027\, 11:00 a.m.–1:00 p.m.\, Urban League of Palm Beach County Main Office\, 1700 N. Australian Avenue\, West Palm Beach\, FL 33407. The Urban League event page (retrieved 2026-12-30) has a "Click to Register" link\; no cost is stated. The email and the page agree. Source: https://ulpbctc.org/event/lunch-level-up-series-marketing-strategies/ \; City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026).
+URL:https://ulpbctc.org/event/lunch-level-up-series-marketing-strategies/
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cra-pleasant-city-outreach-2027-02-11@awormus.github.io
+DTSTAMP:20261230T142200Z
+DTSTART;TZID=America/New_York:20270211T180000
+DTEND;TZID=America/New_York:20270211T200000
+SUMMARY:Pleasant City Community Outreach Meeting — email only\, unconfirmed
+LOCATION:Pleasant City Community Center\, West Palm Beach\, FL
+CATEGORIES:City events
+DESCRIPTION:UNCONFIRMED: added from email only. Pleasant City Community Outreach Meeting\, Thursday\, February 11\, 2027\, 6:00–8:00 p.m.\, Pleasant City Community Center\, per the City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026). Checked 2026-12-30: the City's Meetings & Agendas page\, the CRA Community Meetings page (empty)\, the City's Pleasant City CRA pages\, and the City's CRA news page do not list this meeting\; wpbcra.org could not be retrieved. Source: City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026).
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cra-historic-northwest-outreach-2027-02-18@awormus.github.io
+DTSTAMP:20261230T142200Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Historic Northwest Community Outreach Meeting (Tamarind Ave Streetscape Phase 3) — email only\, unconfirmed
+LOCATION:Location TBA
+CATEGORIES:City events
+DESCRIPTION:UNCONFIRMED: added from email only. Historic Northwest Community Outreach Meeting\, Thursday\, February 18\, 2027\, with updates on Tamarind Avenue Streetscape Phase 3\, per the City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026). The email gives no time and lists the location as TBA\, so this is an all-day entry. Checked 2026-12-30: the City's Meetings & Agendas page\, the CRA Community Meetings page (empty)\, the City's Historic Northwest page\, and the City's CRA news page do not list this meeting\; wpbcra.org could not be retrieved. The email's link was a Facebook page\; that URL was not included with the relayed email\, and Facebook was not fetched. Source: City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026).
 END:VEVENT
 END:VCALENDAR
