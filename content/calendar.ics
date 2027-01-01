@@ -1363,36 +1363,39 @@ URL:https://www.wpb.org/Our-City/Meetings-Agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-salsa-in-a-pot-2027-01-02@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20270101T142510Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T110000
-SUMMARY:GreenMarket Pop-Up Workshop: Salsa in a Pot (Grow Your Own Salsa Garden)
+SUMMARY:GreenMarket Pop-Up Workshop: Salsa in a Pot (Grow Your Own Salsa Garden) — unconfirmed
 LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events
-DESCRIPTION:Grow your own salsa! A hands-on container gardening workshop to learn how to plant and care for your own salsa garden. Saturday\, January 2\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the event page's Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $33.85\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-salsa-in-a-pot-grow-your-own-salsa-garden-tickets-2004462200400 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Salsa-in-a-Pot-01.02.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+DESCRIPTION:Grow your own salsa! A hands-on container gardening workshop to learn how to plant and care for your own salsa garden. Saturday\, January 2\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the event page's Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $33.85\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-salsa-in-a-pot-grow-your-own-salsa-garden-tickets-2004462200400 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Salsa-in-a-Pot-01.02.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026). UPDATE 2027-01-01: UNCONFIRMED. The City event page and the Eventbrite listing both returned HTTP 404 on 2027-01-01\, and the workshop is no longer listed on the City's GreenMarket Special Events page. The Jan 1\, 2027 January schedule email also does not mention this workshop\; for Jan 2 it gives only the market theme. No cancellation notice was found. The previously published details are retained\, and the entry is not marked canceled. Re-checked https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events .
 URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Salsa-in-a-Pot-01.02.2027
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-caprese-salad-2027-01-09@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20270101T142510Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T110000
 SUMMARY:GreenMarket Pop-Up Workshop: Rustic Sicilian Caprese Salad (cooking demo)
 LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events
-DESCRIPTION:Cooking demonstration of Rustic Sicilian Caprese Salad with Olive Branch Markets\, a family-owned business rooted in Sicilian heritage. Saturday\, January 9\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $14.64\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-rustic-sicilian-caprese-salad-demo-tickets-2004462454159 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Rustic-Sicilian-Caprese-Salad-01.09.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+DESCRIPTION:Cooking demonstration of Rustic Sicilian Caprese Salad with Olive Branch Markets\, a family-owned business rooted in Sicilian heritage. Saturday\, January 9\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: the Event Snapshot and the Eventbrite listing (retrieved 2026-12-11) show $14.64\; the page's description line says "Tickets: $17.85"\, which disagrees\, so this calendar follows the Event Snapshot and Eventbrite. Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-rustic-sicilian-caprese-salad-demo-tickets-2004462454159 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Rustic-Sicilian-Caprese-Salad-01.09.2027 \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026). UPDATE 2027-01-01: the City event page (retrieved 2027-01-01) still lists Saturday\, January 9\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street. The earlier price difference is resolved: the page's description line now says "Tickets: $14.64"\, matching its Event Snapshot and the Eventbrite listing (retrieved 2027-01-01): https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-rustic-sicilian-caprese-salad-demo-tickets-2004462454159 \, which shows the same date and time\, $14.64\, scheduled\, and available. Also cited from the West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027)\, which lists the same workshop\, date\, time\, and Olive Branch Markets demo. No difference found.
 URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Rustic-Sicilian-Caprese-Salad-01.09.2027
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-orchids-2027-01-16@awormus.github.io
-DTSTAMP:20261211T143200Z
+DTSTAMP:20270101T142510Z
 DTSTART;TZID=America/New_York:20270116T100000
 DTEND;TZID=America/New_York:20270116T110000
 SUMMARY:GreenMarket Pop-Up Workshop: Help Your Orchids Thrive
 LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events
-DESCRIPTION:Learn how to choose\, place\, water and care for your orchids with Heavenly Orchids\; you take one home. Saturday\, January 16\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: $17.85 (Event Snapshot and page text agree). Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-help-your-orchids-thrive-tickets-2004831277319 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Help-Your-Orchids-Thrive \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026).
+DESCRIPTION:Learn how to choose\, place\, water and care for your orchids with Heavenly Orchids\; you take one home. Saturday\, January 16\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Price: $17.85 (Event Snapshot and page text agree). Registration: https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-help-your-orchids-thrive-tickets-2004831277319 . The email listed this workshop without a time\; the City event page (retrieved 2026-12-11) lists 10:00-11:00 a.m. at Centennial Square & Great Lawn\, and the Special Events page (retrieved 2026-12-11) agrees. Contact: City of West Palm Beach Community Events Division\, (561) 822-1515\, events@wpb.org. Source: event page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Help-Your-Orchids-Thrive \; Special Events page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events \; City email "Make Your Saturday at the GreenMarket!" from West Palm Beach Community Events (Dec 10\, 2026). UPDATE 2027-01-01: the City event page (retrieved 2027-01-01) still lists Saturday\, January 16\, 2027\, 10:00-11:00 a.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, with Heavenly Orchids\; tickets $17.85. The Community Events page and the Special Events page (both retrieved 2027-01-01) agree on 10-11 a.m. Also cited from the West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027)\, which lists this workshop on Saturday\, January 16 without a time\; the time remains the one published on the public pages.
 URL:https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events/Pop-Up-Workshop-Help-Your-Orchids-Thrive
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-vietnamese-coffee-2027-02-27@awormus.github.io
@@ -1418,7 +1421,7 @@ URL:https://www.eventbrite.com/e/wpb-greenmarket-pop-up-workshop-for-the-love-of
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-gm-saturday-market-2026-2027@awormus.github.io
-DTSTAMP:20261218T142600Z
+DTSTAMP:20270101T142510Z
 DTSTART;TZID=America/New_York:20261212T083000
 DTEND;TZID=America/New_York:20261212T133000
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270522T235959Z
@@ -1426,9 +1429,9 @@ EXDATE;TZID=America/New_York:20270206T083000,20270320T083000
 SUMMARY:West Palm Beach GreenMarket (Saturdays)
 LOCATION:Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
 CATEGORIES:City events
-DESCRIPTION:West Palm Beach GreenMarket\, every Saturday\, 8:30 a.m.-1:30 p.m.\, Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Free. Shop fresh produce\, baked goods\, coffee\, teas\, flowers\, and local finds from south Florida vendors\; live music\, Pop-Up Workshops\, and Chef Showcase competitions. The City's recurring event page (retrieved 2026-12-11) lists Saturdays from October 3\, 2026 through May 22\, 2027 at 8:30 AM to 1:30 PM and does not list February 6 or March 20\, 2027\, so those two Saturdays are excluded here. This entry starts at the next listed Saturday (December 12\, 2026) and repeats weekly through May 22\, 2027. Contact: West Palm Beach Community Events Division\, (561) 822-1515. Workshops\, road closures\, and special events at the GreenMarket have separate entries. City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) lists the GreenMarket Saturdays\, 8:30 AM-1:30 PM. Source: recurring event page: https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING \; GreenMarket page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket . UPDATE 2026-12-18: the recurring event page (retrieved 2026-12-18) still lists Saturdays 8:30 AM to 1:30 PM. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists "West Palm Beach GreenMarket | Saturdays | 8:30 a.m.-1:30 p.m." No difference found.
+DESCRIPTION:West Palm Beach GreenMarket\, every Saturday\, 8:30 a.m.-1:30 p.m.\, Waterfront Commons\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Free. Shop fresh produce\, baked goods\, coffee\, teas\, flowers\, and local finds from south Florida vendors\; live music\, Pop-Up Workshops\, and Chef Showcase competitions. The City's recurring event page (retrieved 2026-12-11) lists Saturdays from October 3\, 2026 through May 22\, 2027 at 8:30 AM to 1:30 PM and does not list February 6 or March 20\, 2027\, so those two Saturdays are excluded here. This entry starts at the next listed Saturday (December 12\, 2026) and repeats weekly through May 22\, 2027. Contact: West Palm Beach Community Events Division\, (561) 822-1515. Workshops\, road closures\, and special events at the GreenMarket have separate entries. City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 10\, 2026) lists the GreenMarket Saturdays\, 8:30 AM-1:30 PM. Source: recurring event page: https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING \; GreenMarket page: https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket . UPDATE 2026-12-18: the recurring event page (retrieved 2026-12-18) still lists Saturdays 8:30 AM to 1:30 PM. Also cited from the City email "News & Events in the City of West Palm Beach" (Mayor's Insider newsletter\, Dec 17\, 2026) (public page https://www.wpb.org/News-Folder/News-2026/121726-Mayors-Insider-Newsletter)\, which lists "West Palm Beach GreenMarket | Saturdays | 8:30 a.m.-1:30 p.m." No difference found. UPDATE 2027-01-01: the recurring event page (retrieved 2027-01-01) lists all five January 2027 Saturdays from 8:30 AM\, at Waterfront Commons\, 100 N. Clematis Street. The GreenMarket page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket lists Saturdays through May 22\, 2027\, 8:30 AM-1:30 PM\, closed February 6 and March 20. January 2027 themes from the West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027): Jan 2: Artisan Breads\, Specialty Cheeses\, & Gourmet Finds\; Jan 9: Pop-Up Workshop\, Rustic Sicilian Caprese Salad\; Jan 16: Pop-Up Workshop\, Help Your Orchids Thrive\; Jan 23: Spices\, Seasonings\, Salts & Sauces\; Jan 30: Master Chef Showcase. The Jan 2 and Jan 23 themes are from the email only. The Special Events page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/Special-Events lists pickleball demos on January 2\, 9\, and 16 at 101 S. Flagler Drive\, with no start time\; this calendar does not add separate entries for those. The Master Chef Showcase page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/WPB-GreenMarket/GreenMarket-Master-Chef-Showcase lists Saturday\, January 30\, 10:30 a.m.\, Great Lawn\, with Chefs Mydland Eyester\, Kenson Cesar\, Albert Barrera\, Christine Munoz\, and Robinson Joseph\; no end time is given for the showcase. Recurrence unchanged\; no separate Saturday market entries added. The email notes that all City events are subject to change or cancellation.
 URL:https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:wpb-svc-g20-early-closure-2026-12-14@awormus.github.io
@@ -2363,5 +2366,60 @@ SUMMARY:Historic Northwest Community Outreach Meeting (Tamarind Ave Streetscape 
 LOCATION:Location TBA
 CATEGORIES:City events
 DESCRIPTION:UNCONFIRMED: added from email only. Historic Northwest Community Outreach Meeting\, Thursday\, February 18\, 2027\, with updates on Tamarind Avenue Streetscape Phase 3\, per the City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026). The email gives no time and lists the location as TBA\, so this is an all-day entry. Checked 2026-12-30: the City's Meetings & Agendas page\, the CRA Community Meetings page (empty)\, the City's Historic Northwest page\, and the City's CRA news page do not list this meeting\; wpbcra.org could not be retrieved. The email's link was a Facebook page\; that URL was not included with the relayed email\, and Facebook was not fetched. Source: City email "WPB CRA News & Happenings\, December 2026" (Dec 29\, 2026).
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cbn-tim-charron-band-2027-01-07@awormus.github.io
+DTSTAMP:20270101T142510Z
+DTSTART;TZID=America/New_York:20270107T180000
+DTEND;TZID=America/New_York:20270107T210000
+SUMMARY:Clematis by Night: Tim Charron Band (Country Rock) — FREE
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Music
+DESCRIPTION:Free Clematis by Night concert. Thu Jan 7\, 2027\, 6:00-9:00 p.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Genre: Country Rock. Country rock recording artist who divides his time between Nashville and Florida. City events are subject to change or cancellation. Source: event page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Tim-Charron-Band-01.07.2027 \; Clematis by Night (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night \; West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Tim-Charron-Band-01.07.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cbn-catabella-2027-01-14@awormus.github.io
+DTSTAMP:20270101T142510Z
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T210000
+SUMMARY:Clematis by Night: Catabella (Latin\, Top 40s) — FREE
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Music
+DESCRIPTION:Free Clematis by Night concert. Thu Jan 14\, 2027\, 6:00-9:00 p.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Genre: Latin\, Top 40s. Latin favorites including salsa\, merengue\, bachata and cumbia\, along with Top 40 hits\, pop\, disco\, oldies and classic rock. City events are subject to change or cancellation. Source: event page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Catabella-01.14.2027 \; Clematis by Night (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night \; West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Catabella-01.14.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cbn-soultastic-2027-01-21@awormus.github.io
+DTSTAMP:20270101T142510Z
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T210000
+SUMMARY:Clematis by Night: Soultastic (R&B\, Soul\, Pop) — FREE
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Music
+DESCRIPTION:Free Clematis by Night concert. Thu Jan 21\, 2027\, 6:00-9:00 p.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Genre: R&B\, Soul\, Pop. South Florida female vocal trio celebrating the legendary women of R&B and soul\, with a tribute to the Pointer Sisters. Genre note: the email lists "Soul\, Motown"\; the City event page lists "R&B\, Soul\, Pop". This calendar follows the public page. City events are subject to change or cancellation. Source: event page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Soultastic-01.21.2027 \; Clematis by Night (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night \; West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Soultastic-01.21.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-cbn-florida-swamp-cats-2027-01-28@awormus.github.io
+DTSTAMP:20270101T142510Z
+DTSTART;TZID=America/New_York:20270128T180000
+DTEND;TZID=America/New_York:20270128T210000
+SUMMARY:Clematis by Night: Florida Swamp Cats (New Orleans Street Party) — FREE
+LOCATION:Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Music
+DESCRIPTION:Free Clematis by Night concert. Thu Jan 28\, 2027\, 6:00-9:00 p.m.\, Centennial Square & Great Lawn\, 100 N. Clematis Street\, West Palm Beach\, FL 33401. Genre: New Orleans Street Party. New Orleans party tunes blended with rock\, blues\, and Texas swing. City events are subject to change or cancellation. Source: event page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Florida-Swamp-Cats-01.28.2027 \; Clematis by Night (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night \; West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Clematis-by-Night/Clematis-by-Night-Florida-Swamp-Cats-01.28.2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wpb-evt-sunday-waterfront-aloha-islanders-2027-01-17@awormus.github.io
+DTSTAMP:20270101T142510Z
+DTSTART;TZID=America/New_York:20270117T160000
+DTEND;TZID=America/New_York:20270117T190000
+SUMMARY:Sunday on the Waterfront: Aloha Islanders Holiday Spectacular encore — FREE
+LOCATION:Meyer Amphitheatre\, 104 Datura Street\, West Palm Beach\, FL 33401
+CATEGORIES:City events,Music
+DESCRIPTION:Free special encore performance by Aloha Islanders Hawaiian Entertainment on Sunday on the Waterfront. Sunday\, January 17\, 2027\, 4:00-7:00 p.m.\, Meyer Amphitheatre\, 104 Datura Street\, West Palm Beach\, FL 33401. Genre: Polynesian Music\, Dance Revue\; Polynesian music\, hula\, and Samoan fire knife performances. The original performance was scheduled for December 17\, 2026 at Clematis by Night and was canceled due to inclement weather\; that earlier entry remains canceled. City events are subject to change or cancellation. Source: event page (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Sunday-on-the-Waterfront/Sunday-on-the-Waterfront-Aloha-Islanders-Holiday-Spectacular-01.17.2027 \; Sunday on the Waterfront (retrieved 2027-01-01): https://www.wpb.org/Residents/Community-Events/Events/Sunday-on-the-Waterfront \; West Palm Beach Community Events email "Schedule of Events: January 2027" (Jan 1\, 2027).
+URL:https://www.wpb.org/Residents/Community-Events/Events/Sunday-on-the-Waterfront/Sunday-on-the-Waterfront-Aloha-Islanders-Holiday-Spectacular-01.17.2027
 END:VEVENT
 END:VCALENDAR
